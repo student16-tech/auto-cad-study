@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru" data-root="../../" data-day="4">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>День 4. Точность: объектные привязки, ОРТО, полярное отслеживание — AutoCAD за 21 день</title>
+<meta name="description" content="Строить точно, без &#171;на глаз&#187;: привязки к концам, серединам, центрам и пересечениям, отслеживание от точек. OSNAP (F3), ORTHO (F8), POLAR (F10), OTRACK (F11), Shift+ПКМ — разовая привязка, FROM">
+<meta name="theme-color" content="#f7f8f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151a1f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1.5' y='1.5' width='29' height='29' fill='%23f7f8f6' stroke='%23182024' stroke-width='3'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='%23c42a3d'%3E21%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<link rel="stylesheet" href="../../assets/css/arkush.css">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script src="../../assets/js/app.js" defer></script>
+<script src="../../assets/js/day.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+
+<header class="site-bar">
+  <div class="wrap site-bar-in">
+    <a class="brand" href="../../">AutoCAD за&nbsp;<span>21</span>&nbsp;день</a>
+    <nav class="site-nav" aria-label="Разделы сайта">
+      <a href="../../program/">Программа</a>
+      <a href="../../reference/">Справочники</a>
+      <a href="../../progress/">Мой прогресс</a>
+    </nav>
+    <a class="site-progress" href="../../progress/" aria-label="Мой прогресс">
+      <small>Пройдено</small><b data-days-done>0 / 21</b>
+      <span class="ak-meter" data-days-meter role="progressbar" aria-label="Пройдено дней" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i style="width:0"></i></span>
+    </a>
+  </div>
+</header>
+
+<main id="content">
+  <div class="wrap page">
+
+    <nav class="day-nav" aria-label="Соседние дни">
+      <a class="ak-btn" data-prev href="../3/">← Предыдущий день</a>
+      <a class="ak-btn" data-next href="../5/">Следующий день →</a>
+    </nav>
+
+    <section class="ak-stamp day-stamp" aria-labelledby="title">
+      <div class="ak-stamp-main">
+        <div class="ak-eyebrow" id="dayEyebrow">День 4 из 21</div>
+        <h1 class="ak-stamp-title" id="title">День <span>4</span>. Точность: объектные привязки, ОРТО, полярное отслеживание</h1>
+        <div class="day-pills" id="dayPills"></div>
+        <p class="ak-stamp-lead"><b>Цель дня.</b> Строить точно, без &#171;на глаз&#187;: привязки к концам, серединам, центрам и пересечениям, отслеживание от точек.</p>
+        <div class="ak-cmd">Команда: <b id="cmdline">_DAY 4</b><span class="ak-cursor" aria-hidden="true"></span></div>
+      </div>
+      <div class="ak-stamp-cells">
+        <div class="ak-cell"><small>Дата</small><strong id="cellDate">—</strong></div>
+        <div class="ak-cell"><small>Неделя</small><strong id="cellWeek">—</strong></div>
+        <div class="ak-cell"><small>Сегодня</small><strong id="cellToday">—</strong></div>
+        <div class="ak-cell"><small>Нагрузка</small><strong>1,5–2 ч</strong></div>
+        <div class="ak-cell"><small>Материалы</small><strong id="cellRes">—</strong>
+          <div class="ak-meter" id="meterRes" role="progressbar" aria-label="Просмотрено материалов" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i style="width:0"></i></div></div>
+        <div class="ak-cell"><small>Статус</small><strong id="cellStatus">—</strong></div>
+      </div>
+    </section>
+
+    <div class="layout">
+      <div class="col day-col" id="dayBody" aria-live="polite"></div>
+
+      <aside class="aside" aria-label="Справка">
+        <section class="ak-panel" id="translate">
+          <h3>Как включить русский перевод</h3>
+          <p><b>Видео SourceCAD (YouTube):</b></p>
+          <ol>
+            <li>Запустите видео и нажмите <span class="ak-kbd">⚙</span> «Настройки».</li>
+            <li>Если есть пункт «Аудиодорожка», выберите <b>Русский</b>. Это автодубляж YouTube, он есть не на всех роликах.</li>
+            <li>Если дорожки нет: «Субтитры» → «Английский (автоматически)» → «Перевести» → <b>Русский</b>.</li>
+          </ol>
+          <p class="note panel-gap">Если во встроенном плеере нет русской дорожки, нажмите «Открыть на YouTube» под видео.</p>
+          <p class="panel-gap"><b>Autodesk и статьи:</b> в Chrome или Edge щёлкните правой кнопкой по странице → «Перевести на русский». У видео Autodesk включайте субтитры (CC).</p>
+          <p class="note">Команды даны по-английски. С подчёркиванием (<span class="ak-kbd">_LINE</span>) они работают в любой языковой версии AutoCAD.</p>
+        </section>
+
+        <section class="ak-panel">
+          <h3>Распорядок дня</h3>
+          <ul>
+            <li><b>20–30 мин</b> урок Autodesk: теория и термины</li>
+            <li><b>30–40 мин</b> SourceCAD: повторяйте за автором</li>
+            <li><b>~20 мин</b> урок на русском, закрепление</li>
+            <li><b>30–40 мин</b> практика по заданию дня</li>
+            <li><b>~5 мин</b> вопросы для самопроверки</li>
+          </ul>
+        </section>
+
+        <section class="ak-panel">
+          <h3>Все дни курса</h3>
+          <p>Все 21 день открыты сразу, проходить можно в своём темпе.</p>
+          <a class="ak-btn ak-btn-link" href="../../program/">Программа курса</a>
+        </section>
+      </aside>
+    </div>
+
+    <nav class="day-nav" aria-label="Соседние дни">
+      <a class="ak-btn" data-prev href="../3/">← Предыдущий день</a>
+      <a class="ak-btn" data-next href="../5/">Следующий день →</a>
+    </nav>
+
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Материалы: Autodesk, SourceCAD и авторы уроков на русском</span>
+    <a href="../../reference/#updates">Журнал обновлений</a>
+  </div>
+</footer>
+</body>
+</html>

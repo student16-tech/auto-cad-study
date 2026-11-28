@@ -1,0 +1,49 @@
+/* Креслярський аркуш — generated from tokens.json (design-system/tokens.json). Не редактировать вручную. */
+:root{
+  color-scheme:light dark;
+  /* Цвет: светлая тема */
+  --bg:#f7f8f6;
+  --fg:#182024;
+  --muted:#566268;
+  --primary:#c42a3d;
+  --accent:#f2b31b;
+  --on-accent:#182024;
+  --accent-hover:#e0a20f;
+  --accent-pressed:#c98f08;
+  --btn-border:#182024;
+  --line:rgba(24,32,36,.24);
+  --grid:rgba(24,32,36,.05);
+  --tint-hover:rgba(24,32,36,.06);
+  --tint-press:rgba(24,32,36,.12);
+  --today-mark:inset 4px 0 0 #c42a3d;
+
+  /* Шрифты */
+  --font-display:"Tektur","Arial Narrow",system-ui,sans-serif;
+  --font-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+
+  /* Отступы */
+  --space-4:4px;--space-8:8px;--space-12:12px;--space-16:16px;--space-24:24px;--space-32:32px;--space-48:48px;--space-64:64px;
+  --grid-step:24px;
+
+  /* Скругления, линии, размеры */
+  --radius-none:0px;
+  --hairline:1px;--control:1.5px;--frame:2px;--focus-ring:2px;
+  --button-height:44px;--page-max:1180px;--aside-width:340px;--day-number-box:48px;--measure:68ch;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#151a1f;--fg:#e6eaeb;--muted:#9ba7ad;--primary:#ff6b78;--accent:#f5bd3a;
+    --on-accent:#151a1f;--accent-hover:#ffc95a;--accent-pressed:#e3a92a;--btn-border:#f5bd3a;
+    --line:rgba(230,234,235,.24);--grid:rgba(230,234,235,.05);
+    --tint-hover:rgba(230,234,235,.08);--tint-press:rgba(230,234,235,.16);
+    --today-mark:inset 4px 0 0 #ff6b78;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#151a1f;--fg:#e6eaeb;--muted:#9ba7ad;--primary:#ff6b78;--accent:#f5bd3a;
+  --on-accent:#151a1f;--accent-hover:#ffc95a;--accent-pressed:#e3a92a;--btn-border:#f5bd3a;
+  --line:rgba(230,234,235,.24);--grid:rgba(230,234,235,.05);
+  --tint-hover:rgba(230,234,235,.08);--tint-press:rgba(230,234,235,.16);
+  --today-mark:inset 4px 0 0 #ff6b78;
+}

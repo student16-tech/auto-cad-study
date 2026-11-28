@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru" data-root="./">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Страница не найдена — AutoCAD за 21 день</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f7f8f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151a1f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1.5' y='1.5' width='29' height='29' fill='%23f7f8f6' stroke='%23182024' stroke-width='3'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='%23c42a3d'%3E21%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<script>
+/* GitHub Pages отдаёт эту страницу по любому несуществующему адресу и любой глубины,
+   поэтому относительные ссылки здесь не работают. Ищем корень сайта: «/<репозиторий>/» (сайт проекта
+   на github.io) или «/» (свой домен, локальный сервер) — там, где лежат стили сайта, — и ставим <base>. */
+(function () {
+  var doc = document.documentElement;
+  doc.style.visibility = "hidden";
+  var seg = location.pathname.split("/")[1];
+  var cands = (seg && location.pathname.indexOf("/" + seg + "/") === 0) ? ["/" + seg + "/", "/"] : ["/"];
+  function probe(b) {
+    return fetch(b + "assets/css/tokens.css", { cache: "no-cache" })
+      .then(function (r) { return r.ok && /css/.test(r.headers.get("content-type") || "") ? b : null; }, function () { return null; });
+  }
+  function add(tag, attrs) {
+    var el = document.createElement(tag);
+    for (var k in attrs) el[k] = attrs[k];
+    document.head.appendChild(el);
+    return el;
+  }
+  Promise.all(cands.map(probe)).then(function (found) {
+    var base = found.filter(Boolean)[0] || "/";
+    var b = document.createElement("base"); b.href = base;
+    document.head.insertBefore(b, document.head.firstChild);
+    var css = ["assets/css/tokens.css", "assets/css/arkush.css", "assets/css/site.css"], left = css.length;
+    function shown() { if (--left <= 0) doc.style.visibility = ""; }
+    css.forEach(function (h) { var l = add("link", { rel: "stylesheet", href: h }); l.onload = l.onerror = shown; });
+    add("script", { src: "assets/js/app.js", async: false });
+    add("script", { src: "assets/js/notfound.js", async: false });
+  });
+  setTimeout(function () { doc.style.visibility = ""; }, 3000);
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+
+<header class="site-bar">
+  <div class="wrap site-bar-in">
+    <a class="brand" href="./">AutoCAD за&nbsp;<span>21</span>&nbsp;день</a>
+    <nav class="site-nav" aria-label="Разделы сайта">
+      <a href="program/">Программа</a>
+      <a href="reference/">Справочники</a>
+      <a href="progress/">Мой прогресс</a>
+    </nav>
+    <a class="site-progress" href="progress/" aria-label="Мой прогресс">
+      <small>Пройдено</small><b data-days-done>0 / 21</b>
+      <span class="ak-meter" data-days-meter role="progressbar" aria-label="Пройдено дней" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i style="width:0"></i></span>
+    </a>
+  </div>
+</header>
+
+<main id="content">
+  <div class="wrap page">
+
+    <section class="ak-stamp" aria-labelledby="title">
+      <div class="ak-stamp-main">
+        <div class="ak-eyebrow">Ошибка 404</div>
+        <h1 class="ak-stamp-title" id="title">Лист не найден</h1>
+        <p class="ak-stamp-lead">Такой страницы на сайте нет: ссылка устарела или в адресе опечатка. Ваши отметки на месте — они хранятся в этом браузере.</p>
+        <p class="ak-stamp-lead nf-hint" id="nfHint" hidden></p>
+        <div class="stamp-actions">
+          <a class="ak-btn ak-btn-primary" id="ctaMain" href="day/1/">Начать с дня 1</a>
+          <a class="ak-btn" id="ctaToday" href="day/1/" hidden>К сегодняшнему дню</a>
+        </div>
+        <div class="ak-cmd">Команда: <b id="cmdline">_OPEN  файл не найден</b><span class="ak-cursor" aria-hidden="true"></span></div>
+      </div>
+      <div class="ak-stamp-cells">
+        <div class="ak-cell"><small>Адрес</small><strong class="nf-path" id="cellPath">—</strong></div>
+        <div class="ak-cell"><small>Пройдено дней</small><strong id="cellDays">0 / 21</strong>
+          <div class="ak-meter" id="meterDays" role="progressbar" aria-label="Пройдено дней" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i style="width:0"></i></div></div>
+        <div class="ak-cell"><small>Начало</small><strong id="cellStart">—</strong></div>
+        <div class="ak-cell"><small>Сегодня</small><strong id="cellToday">—</strong></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="whereTitle">
+      <div class="section-head">
+        <div class="ak-eyebrow">Разделы</div>
+        <h2 id="whereTitle">Куда перейти</h2>
+      </div>
+      <div class="cards nf-cards">
+        <a class="ak-panel nf-card" href="./"><h3>Главная</h3><p>О курсе, дата старта и план на 21 день.</p></a>
+        <a class="ak-panel nf-card" href="program/"><h3>Программа курса</h3><p>Цель, команды и материалы каждого дня.</p></a>
+        <a class="ak-panel nf-card" href="reference/"><h3>Справочники</h3><p>Шпаргалка команд, горячие клавиши, частые вопросы.</p></a>
+        <a class="ak-panel nf-card" href="progress/"><h3>Мой прогресс</h3><p>Отметки, дата старта и перенос на другое устройство.</p></a>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Материалы: Autodesk, SourceCAD и авторы уроков на русском</span>
+    <a href="reference/#updates">Журнал обновлений</a>
+  </div>
+</footer>
+</body>
+</html>

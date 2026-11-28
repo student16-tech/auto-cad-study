@@ -1,0 +1,268 @@
+{
+  "version": "1.2",
+  "updated": "2026-11-28",
+  "hours": "1,5–2 ч",
+  "weeks": {
+    "1": "Основы рисования и редактирования",
+    "2": "Оформление: слои, текст, размеры, блоки",
+    "3": "Листы, печать и итоговый проект"
+  },
+  "log": [
+    {"date": "2026-11-28", "text": "Версия 1.2: заменены 5 недоступных уроков Autodesk (дни 1, 4, 5, 6, 14) — курс Hitchhiker's guide убран с сайта Autodesk Learn, вместо него разделы этого руководства в справке AutoCAD."},
+    {"date": "2026-10-09", "text": "Версия 1.1: даты всех 21 дня считаются от даты старта, которую выбирает ученик."},
+    {"date": "2026-10-09", "text": "Версия 1.0: план утверждён, 21 день, 50+ проверенных материалов."}
+  ],
+  "days": [
+    {"n": 1, "week": 1, "tag": null, "title": "Установка, интерфейс и навигация",
+     "goal": "Познакомиться с окном AutoCAD: лента, командная строка, вкладки файлов, пространство модели и навигация мышью.",
+     "commands": ["ZOOM", "PAN", "OPTIONS", "Колесо мыши", "F2 — история команд"],
+     "materials": [
+      {"id": "d01-m1", "source": "a", "title": "Introduction to AutoCAD — Setting the stage", "url": "https://www.autodesk.com/learn/ondemand/tutorial/introduction-to-autocad-setting-the-stage", "note": "Официальный вводный урок: интерфейс, навигация, сохранение", "minutes": 5},
+      {"id": "d01-m2", "source": "a", "title": "Quick Start Guide: 1–4 (Introducing AutoCAD, интерфейс, панель навигации, ViewCube)", "url": "https://www.autodesk.com/learn/ondemand/curated/autocad-quick-start-guide/6tgi96EoKmtOJDgWZN98BU", "note": "Пройдите уроки 1–4 подряд", "minutes": 20},
+      {"id": "d01-m3", "source": "s", "title": "AutoCAD Basic Tutorial for Beginners — Part 1 of 3", "url": "https://www.youtube.com/watch?v=cmR9cfWJRUU", "youtube": "cmR9cfWJRUU", "note": "Включите русскую аудиодорожку или автоперевод субтитров", "minutes": 35},
+      {"id": "d01-m4", "source": "r", "title": "ITРазвитие. Урок №1.1. Настройка интерфейса", "url": "https://www.youtube.com/watch?v=wEGjYPqT_Yo", "youtube": "wEGjYPqT_Yo", "note": "", "minutes": 15},
+      {"id": "d01-m5", "source": "r", "title": "Алексей Меркулов. [AutoCAD для начинающих] Начало работы", "url": "https://www.youtube.com/watch?v=smaGYwj6Pes", "youtube": "smaGYwj6Pes", "note": "", "minutes": 15}
+     ],
+     "practice": ["Установите AutoCAD (пробная или учебная версия Autodesk Education).", "Создайте файл по шаблону acadiso.dwt и сохраните как day01.dwg.", "Нарисуйте любые 10 объектов, потренируйте ZOOM колесом, двойной щелчок колесом (показать всё) и панорамирование.", "Включите и выключите сетку (F7), динамический ввод (F12), посмотрите историю команд (F2)."],
+     "questions": ["Чем пространство модели отличается от листа?", "Где находится командная строка и как её вернуть, если она пропала (Ctrl+9)?", "Что делает двойной щелчок колесом мыши?"]},
+
+    {"n": 2, "week": 1, "tag": null, "title": "Шаблоны, единицы, координаты, динамический ввод",
+     "goal": "Научиться задавать точные размеры: абсолютные и относительные координаты, полярный ввод, единицы чертежа в миллиметрах.",
+     "commands": ["UNITS", "NEW", "@x,y", "@длина<угол", "F12 — динамический ввод"],
+     "materials": [
+      {"id": "d02-m1", "source": "a", "title": "Quick Start Guide: Drawing templates in AutoCAD", "url": "https://www.autodesk.com/learn/ondemand/curated/autocad-quick-start-guide/IdMXey7GifORD6txusjmw", "note": "", "minutes": 8},
+      {"id": "d02-m2", "source": "a", "title": "Quick Start Guide: Dynamic input in AutoCAD", "url": "https://www.autodesk.com/learn/ondemand/curated/autocad-quick-start-guide/2WcwBClb1ZZGOAOSuyEhia", "note": "", "minutes": 8},
+      {"id": "d02-m3", "source": "s", "title": "Complete AutoCAD course for beginners (первая часть: интерфейс, единицы, координаты)", "url": "https://www.youtube.com/watch?v=KExEwose2cQ", "youtube": "KExEwose2cQ", "note": "Длинное видео, смотрим по частям в дни 2, 4, 6", "minutes": 40},
+      {"id": "d02-m4", "source": "r", "title": "Profileschool. Первые шаги в AutoCAD: основные инструменты (Д. Щербаков)", "url": "https://www.youtube.com/watch?v=TvJsY0OVdM0", "youtube": "TvJsY0OVdM0", "note": "", "minutes": 20}
+     ],
+     "practice": ["Создайте файл day02.dwg по acadiso.dwt, в UNITS проверьте: миллиметры, точность 0.", "Начертите прямоугольник 200×120 только линиями, вводя относительные координаты @200,0 и т.д.", "Начертите треугольник со сторонами 100 мм под углом 60° с помощью полярного ввода @100<60.", "Начертите ломаную по координатам: 0,0 → @150,0 → @0,80 → @-50,0 → @0,40 → @-100,0 → C."],
+     "questions": ["Чем запись @50,30 отличается от 50,30?", "Как задать отрезок длиной 75 мм под углом 135°?", "Какой шаблон выбрать для чертежа в миллиметрах?"]},
+
+    {"n": 3, "week": 1, "tag": null, "title": "Примитивы: отрезок, прямоугольник, круг, дуга, полилиния",
+     "goal": "Освоить основные команды рисования и их опции.",
+     "commands": ["LINE", "RECTANG", "CIRCLE", "ARC", "PLINE", "POLYGON", "ELLIPSE"],
+     "materials": [
+      {"id": "d03-m1", "source": "a", "title": "Quick Start Guide: Rectangles in AutoCAD", "url": "https://www.autodesk.com/learn/ondemand/curated/autocad-quick-start-guide/1vImfAYpNKNy8FFzQoX9Gd", "note": "", "minutes": 6},
+      {"id": "d03-m2", "source": "a", "title": "Quick Start Guide: Arcs in AutoCAD", "url": "https://www.autodesk.com/learn/ondemand/curated/autocad-quick-start-guide/4RBvjRcUYHiWFtXH36XyPC", "note": "", "minutes": 6},
+      {"id": "d03-m3", "source": "a", "title": "Quick Start Guide: Polylines in AutoCAD", "url": "https://www.autodesk.com/learn/ondemand/curated/autocad-quick-start-guide/1B3WdJMO9z3iO8MVApFc5E", "note": "", "minutes": 6},
+      {"id": "d03-m4", "source": "s", "title": "AutoCAD Basic Tutorial for Beginners — Part 2 of 3", "url": "https://www.youtube.com/watch?v=g_jKTv3pLp0", "youtube": "g_jKTv3pLp0", "note": "", "minutes": 35},
+      {"id": "d03-m5", "source": "r", "title": "ITРазвитие. Урок №2.1. Панели инструментов. Панель рисования", "url": "https://www.youtube.com/watch?v=T3WB_3jw5hQ", "youtube": "T3WB_3jw5hQ", "note": "", "minutes": 20}
+     ],
+     "practice": ["Начертите прямоугольник 300×200 со скруглёнными углами R20 (опция Fillet команды RECTANG).", "Начертите круги Ø80 и Ø40 с общим центром, затем круг по 3 точкам и круг касательный к двум другим (TTR).", "Начертите правильный шестиугольник, вписанный в окружность R50.", "Начертите контур полилинией с дуговым сегментом и замкните его."],
+     "questions": ["Чем полилиния отличается от набора отрезков?", "Какие способы построения круга вы знаете?", "Как отменить последнюю точку, не выходя из команды LINE?"]},
+
+    {"n": 4, "week": 1, "tag": null, "title": "Точность: объектные привязки, ОРТО, полярное отслеживание",
+     "goal": "Строить точно, без «на глаз»: привязки к концам, серединам, центрам и пересечениям, отслеживание от точек.",
+     "commands": ["OSNAP (F3)", "ORTHO (F8)", "POLAR (F10)", "OTRACK (F11)", "Shift+ПКМ — разовая привязка", "FROM"],
+     "materials": [
+      {"id": "d04-m1", "source": "a", "title": "Quick Start Guide: Object Snap in AutoCAD", "url": "https://www.autodesk.com/learn/ondemand/curated/autocad-quick-start-guide/474tJGWPSyyAf7VMuF8R1w", "note": "", "minutes": 6},
+      {"id": "d04-m2", "source": "a", "title": "Справка AutoCAD: «Hitchhiker's Guide to AutoCAD», раздел Precision", "url": "https://help.autodesk.com/view/ACD/2024/ENU/?guid=GUID-061A5ED6-E7F7-437E-978B-58146316EF40", "note": "Точное построение. Переведите страницу браузером", "minutes": 10},
+      {"id": "d04-m3", "source": "s", "title": "Complete AutoCAD course for beginners (продолжение: привязки и точность)", "url": "https://www.youtube.com/watch?v=KExEwose2cQ", "youtube": "KExEwose2cQ", "note": "Продолжайте с места, где остановились", "minutes": 35},
+      {"id": "d04-m4", "source": "r", "title": "Алексей Меркулов. [AutoCAD для начинающих] Принципы черчения", "url": "https://www.youtube.com/watch?v=mxnkkBODIXA", "youtube": "mxnkkBODIXA", "note": "", "minutes": 20}
+     ],
+     "practice": ["Включите привязки: конточка, середина, центр, пересечение, перпендикуляр, касательная.", "Начертите квадрат 100×100 и из середины каждой стороны проведите отрезки к центру квадрата.", "Постройте круг R30, центр которого смещён на 40 и 25 мм от угла прямоугольника (FROM).", "Проведите касательную к двум окружностям разного диаметра."],
+     "questions": ["Чем ОРТО отличается от полярного отслеживания?", "Как временно включить привязку, которая выключена в настройках?", "Для чего нужно объектное отслеживание (F11)?"]},
+
+    {"n": 5, "week": 1, "tag": null, "title": "Выбор объектов и основное редактирование",
+     "goal": "Освоить рамки выбора и главные команды редактирования.",
+     "commands": ["MOVE", "COPY", "ROTATE", "SCALE", "MIRROR", "OFFSET", "TRIM", "EXTEND", "FILLET", "CHAMFER", "ERASE"],
+     "materials": [
+      {"id": "d05-m1", "source": "a", "title": "Quick Start Guide: Select objects in AutoCAD", "url": "https://www.autodesk.com/learn/ondemand/curated/autocad-quick-start-guide/1OLNDL7EJyKJvuIgEHVoXB", "note": "", "minutes": 6},
+      {"id": "d05-m2", "source": "a", "title": "Справка AutoCAD: «Hitchhiker's Guide to AutoCAD», раздел Modify", "url": "https://help.autodesk.com/view/ACD/2024/ENU/?guid=GUID-29B2169B-01D9-429B-9DCD-5D3552E5E68E", "note": "Команды редактирования. Переведите страницу браузером", "minutes": 15},
+      {"id": "d05-m3", "source": "s", "title": "AutoCAD Basic Tutorial for Beginners — Part 3 of 3", "url": "https://www.youtube.com/watch?v=37S-2wZ2r0Q", "youtube": "37S-2wZ2r0Q", "note": "", "minutes": 35},
+      {"id": "d05-m4", "source": "r", "title": "Profileschool. Autodesk AutoCAD: базовый уровень. Занятие №1 (Д. Щербаков)", "url": "https://www.youtube.com/watch?v=bsz_mFMpb7Y", "youtube": "bsz_mFMpb7Y", "note": "Длинный вебинар, смотрите часть о редактировании", "minutes": 25}
+     ],
+     "practice": ["Начертите контур рамки: внешний прямоугольник 250×150, OFFSET внутрь на 10 мм.", "Скруглите внешние углы R15 (FILLET), внутренние — фаской 5×5 (CHAMFER).", "Нарисуйте половину симметричной детали и достройте вторую половину командой MIRROR.", "Отработайте TRIM и EXTEND на сетке из пересекающихся отрезков."],
+     "questions": ["Чем рамка слева направо отличается от рамки справа налево?", "Что делает FILLET с радиусом 0?", "Когда удобнее OFFSET, а когда COPY?"]},
+
+    {"n": 6, "week": 1, "tag": null, "title": "Массивы, ручки, свойства, редактирование полилиний",
+     "goal": "Ускорить работу: массивы, правка ручками, палитра свойств, соединение и растягивание.",
+     "commands": ["ARRAY (ARRAYRECT, ARRAYPOLAR)", "STRETCH", "JOIN", "PEDIT", "EXPLODE", "PROPERTIES (Ctrl+1)", "MATCHPROP"],
+     "materials": [
+      {"id": "d06-m1", "source": "a", "title": "Справка AutoCAD: «Hitchhiker's Guide to AutoCAD», раздел Properties", "url": "https://help.autodesk.com/view/ACD/2024/ENU/?guid=GUID-0621F211-3587-4932-BB3D-4D92ECB58042", "note": "Свойства объектов и палитра свойств. Переведите страницу браузером", "minutes": 10},
+      {"id": "d06-m2", "source": "s", "title": "Complete AutoCAD course for beginners (продолжение: массивы и правка)", "url": "https://www.youtube.com/watch?v=KExEwose2cQ", "youtube": "KExEwose2cQ", "note": "", "minutes": 35},
+      {"id": "d06-m3", "source": "r", "title": "AutoCAD-Просто.ру. Как работать в Автокаде. Научись чертить в программе!", "url": "https://www.youtube.com/watch?v=lhTPbI3hGc4", "youtube": "lhTPbI3hGc4", "note": "", "minutes": 20}
+     ],
+     "practice": ["Начертите фланец: круг Ø200, отверстия Ø16 на окружности Ø160, 8 штук — полярным массивом.", "Сделайте прямоугольный массив 4×3 из квадратов 20×20 с шагом 30.", "Растяните прямоугольник на 50 мм вправо командой STRETCH.", "Соедините 4 отрезка в одну полилинию (JOIN) и задайте ей ширину 2 мм через PEDIT."],
+     "questions": ["Как отредактировать уже созданный ассоциативный массив?", "Чем STRETCH отличается от SCALE?", "Что произойдёт с полилинией после EXPLODE?"]},
+
+    {"n": 7, "week": 1, "tag": "test", "title": "Повторение недели и первая деталь",
+     "goal": "Собрать всё изученное в одном чертеже детали.",
+     "commands": ["Все команды недели 1"],
+     "materials": [
+      {"id": "d07-m1", "source": "s", "title": "2D AutoCAD Practice drawing with annotations from scratch (часть с построением геометрии)", "url": "https://www.youtube.com/watch?v=-PngTk9Omso", "youtube": "-PngTk9Omso", "note": "Пока строим только геометрию, без размеров", "minutes": 35},
+      {"id": "d07-m2", "source": "r", "title": "ITРазвитие. Урок №4.1. Практическая работа. Чертим деталь", "url": "https://www.youtube.com/watch?v=_JLjELMMluY", "youtube": "_JLjELMMluY", "note": "", "minutes": 25},
+      {"id": "d07-m3", "source": "a", "title": "Справка: AutoCAD Foundations — повторение основ", "url": "https://help.autodesk.com/view/ACD/2025/ENU/?guid=ACD_FOUNDATIONS_STEP_BY_STEP_LANDING", "note": "Пробегитесь по темам, которые вызвали трудности", "minutes": 15}
+     ],
+     "practice": ["Повторите деталь из урока SourceCAD самостоятельно, не глядя в видео.", "Начертите деталь «пластина»: 180×100, четыре отверстия Ø12 в 15 мм от краёв, центральный паз 60×20 со скруглёнными концами.", "Засеките время: цель — уложиться в 20 минут."],
+     "questions": ["Какие 5 команд вы использовали чаще всего?", "Какую часть детали было сложнее всего построить и почему?", "Запишите 3 горячие клавиши, которые уже помните."]},
+
+    {"n": 8, "week": 2, "tag": null, "title": "Слои, типы и веса линий",
+     "goal": "Организовать чертёж по слоям: контур, оси, размеры, штриховка, текст. Настроить тип и толщину линий.",
+     "commands": ["LAYER (LA)", "LINETYPE", "LTSCALE", "LWEIGHT", "LAYISO / LAYUNISO"],
+     "materials": [
+      {"id": "d08-m1", "source": "a", "title": "Quick Start Guide: AutoCAD layers", "url": "https://www.autodesk.com/learn/ondemand/curated/autocad-quick-start-guide/HjqmJa9oTyrpKJ2oyZYjw", "note": "", "minutes": 6},
+      {"id": "d08-m2", "source": "a", "title": "Quick Start Guide: Layer linetypes in AutoCAD", "url": "https://www.autodesk.com/learn/ondemand/curated/autocad-quick-start-guide/1D3iWVoayDNI0UdmWfc3Pe", "note": "", "minutes": 6},
+      {"id": "d08-m3", "source": "s", "title": "Complete AutoCAD course for beginners (раздел о слоях)", "url": "https://www.youtube.com/watch?v=KExEwose2cQ", "youtube": "KExEwose2cQ", "note": "Отдельного урока SourceCAD о слоях пока не нашлось, смотрим раздел полного курса", "minutes": 30},
+      {"id": "d08-m4", "source": "r", "title": "ITРазвитие. Урок №4.2. Работа со слоями", "url": "https://www.youtube.com/watch?v=KBqZ9V5zoO0", "youtube": "KBqZ9V5zoO0", "note": "", "minutes": 20},
+      {"id": "d08-m5", "source": "r", "title": "Profileschool. Слои в AutoCAD (Д. Щербаков)", "url": "https://www.youtube.com/watch?v=ztlzXqXszns", "youtube": "ztlzXqXszns", "note": "", "minutes": 20}
+     ],
+     "practice": ["Создайте слои: Контур (0.5 мм, сплошная), Тонкие (0.25), Оси (штрихпунктир CENTER, 0.25), Размеры, Штриховка, Текст.", "Перенесите деталь из дня 7 в шаблон со слоями и раскидайте объекты по слоям.", "Настройте LTSCALE так, чтобы осевые линии были видны штрихпунктиром.", "Включите отображение веса линий и сравните вид."],
+     "questions": ["Почему объекты лучше рисовать со свойствами «ПоСлою»?", "Чем «заморозить» слой отличается от «выключить»?", "Что регулирует LTSCALE?"]},
+
+    {"n": 9, "week": 2, "tag": null, "title": "Текст и текстовые стили",
+     "goal": "Подписывать чертежи: однострочный и многострочный текст, текстовые стили, редактирование.",
+     "commands": ["TEXT", "MTEXT", "STYLE", "DDEDIT / двойной щелчок", "FIND"],
+     "materials": [
+      {"id": "d09-m1", "source": "a", "title": "Quick Start Guide: Multiline text in AutoCAD", "url": "https://www.autodesk.com/learn/ondemand/curated/autocad-quick-start-guide/7MhQ58SpRmNwonkoMFBZJ2", "note": "", "minutes": 6},
+      {"id": "d09-m2", "source": "s", "title": "Статья SourceCAD: 24 AutoCAD bad practices you should avoid", "url": "https://sourcecad.com/autocad-bad-practices/", "note": "Переведите страницу браузером", "minutes": 15},
+      {"id": "d09-m3", "source": "s", "title": "Complete AutoCAD course for beginners (раздел о тексте)", "url": "https://www.youtube.com/watch?v=KExEwose2cQ", "youtube": "KExEwose2cQ", "note": "", "minutes": 25},
+      {"id": "d09-m4", "source": "r", "title": "Алексей Меркулов. Пошаговый план создания шаблона Автокад (часть о текстовых стилях)", "url": "https://www.youtube.com/watch?v=4im3IxP6ZxY", "youtube": "4im3IxP6ZxY", "note": "Это видео понадобится ещё в дни 10 и 16", "minutes": 20}
+     ],
+     "practice": ["Создайте текстовый стиль «Чертёжный» со шрифтом ISOCPEUR или GOST type A (если установлен) или Arial.", "Подпишите деталь: название, материал, примечания многострочным текстом с нумерованным списком.", "Создайте 3 однострочные надписи высотой 2.5, 3.5 и 5 мм.", "Найдите и замените слово во всех надписях командой FIND."],
+     "questions": ["Когда использовать TEXT, а когда MTEXT?", "Где меняется шрифт для всех надписей сразу?", "Какие стандартные высоты шрифта применяются на чертежах?"]},
+
+    {"n": 10, "week": 2, "tag": null, "title": "Размеры и размерные стили",
+     "goal": "Проставлять линейные, параллельные, радиальные, угловые и цепные размеры, настраивать размерный стиль.",
+     "commands": ["DIMLINEAR", "DIMALIGNED", "DIMRADIUS", "DIMDIAMETER", "DIMANGULAR", "DIMCONTINUE", "DIMBASELINE", "DIMSTYLE", "DIM"],
+     "materials": [
+      {"id": "d10-m1", "source": "a", "title": "Quick Start Guide: Dimensioning in AutoCAD", "url": "https://www.autodesk.com/learn/ondemand/curated/autocad-quick-start-guide/7jh3XJvIreNTfzhB7igmRS", "note": "", "minutes": 6},
+      {"id": "d10-m2", "source": "a", "title": "Dimensioning in AutoCAD (уроки 1–10: стили, линейные и цепные размеры)", "url": "https://www.autodesk.com/learn/ondemand/curated/dimensioning-in-autocad", "note": "Короткие официальные уроки по 2–4 минуты", "minutes": 25},
+      {"id": "d10-m3", "source": "s", "title": "Making Dimension styles in AutoCAD", "url": "https://www.youtube.com/watch?v=pyFqOeq6cYw", "youtube": "pyFqOeq6cYw", "note": "", "minutes": 25},
+      {"id": "d10-m4", "source": "r", "title": "Алексей Меркулов. Пошаговый план создания шаблона (часть о размерных стилях)", "url": "https://www.youtube.com/watch?v=4im3IxP6ZxY", "youtube": "4im3IxP6ZxY", "note": "", "minutes": 15}
+     ],
+     "practice": ["Создайте размерный стиль «ГОСТ-3.5»: засечки или стрелки 3 мм, текст 3.5 мм над линией, отступ выносных линий 2 мм.", "Проставьте все размеры детали из дня 7: габариты, цепочка отверстий, радиусы, диаметры.", "Добавьте один угловой размер и один размер от базы (DIMBASELINE).", "Выровняйте размеры с помощью DIMSPACE."],
+     "questions": ["Чем DIMLINEAR отличается от DIMALIGNED?", "Как изменить вид всех размеров на чертеже сразу?", "Почему размеры лучше ставить на отдельном слое?"]},
+
+    {"n": 11, "week": 2, "tag": null, "title": "Штриховка и заливка",
+     "goal": "Штриховать сечения и поверхности, выбирать образцы, масштаб и угол, редактировать штриховку.",
+     "commands": ["HATCH (H)", "HATCHEDIT", "GRADIENT", "ANSI31", "Ассоциативность"],
+     "materials": [
+      {"id": "d11-m1", "source": "a", "title": "Quick Start Guide: Hatch objects in AutoCAD", "url": "https://www.autodesk.com/learn/ondemand/curated/autocad-quick-start-guide/6VgJV2qUAXSZUHTrlVOHid", "note": "", "minutes": 6},
+      {"id": "d11-m2", "source": "s", "title": "Hatch and Gradient commands of AutoCAD", "url": "https://www.youtube.com/watch?v=98zmIfVl2eE", "youtube": "98zmIfVl2eE", "note": "", "minutes": 25},
+      {"id": "d11-m3", "source": "s", "title": "Статья SourceCAD: Custom hatch patterns in AutoCAD", "url": "https://sourcecad.com/blog/custom-hatch-patterns-in-autocad", "note": "Для интереса, по желанию", "minutes": 10},
+      {"id": "d11-m4", "source": "r", "title": "«Самоучитель AutoCAD». Как добавить штриховку в Автокад", "url": "https://www.youtube.com/watch?v=FVp6FA5WwG0", "youtube": "FVp6FA5WwG0", "note": "", "minutes": 15}
+     ],
+     "practice": ["Начертите разрез втулки и заштрихуйте его образцом ANSI31 под 45°.", "Подберите масштаб штриховки так, чтобы шаг линий был 2–3 мм.", "Сделайте штриховку ассоциативной и измените контур: штриховка должна обновиться.", "Заполните прямоугольник градиентом и поменяйте цвета."],
+     "questions": ["Что такое ассоциативная штриховка?", "Почему штриховка иногда не создаётся (незамкнутый контур)?", "Как поменять масштаб уже созданной штриховки?"]},
+
+    {"n": 12, "week": 2, "tag": null, "title": "Блоки: создание, вставка, переопределение",
+     "goal": "Превращать повторяющиеся элементы в блоки, вставлять их, менять базовую точку и переопределять.",
+     "commands": ["BLOCK (B)", "INSERT (I)", "WBLOCK", "BEDIT", "REFEDIT", "PURGE", "DesignCenter (Ctrl+2)"],
+     "materials": [
+      {"id": "d12-m1", "source": "a", "title": "Quick Start Guide: Block creation in AutoCAD", "url": "https://www.autodesk.com/learn/ondemand/curated/autocad-quick-start-guide/7nzfVoHJcIeDumRBZN9WE3", "note": "", "minutes": 6},
+      {"id": "d12-m2", "source": "s", "title": "Статья SourceCAD: How to make and modify AutoCAD blocks — complete tutorial", "url": "https://sourcecad.com/blog/autocad-blocks-complete-tutorial", "note": "Переведите страницу браузером", "minutes": 20},
+      {"id": "d12-m3", "source": "s", "title": "Complete AutoCAD course for beginners (раздел о блоках)", "url": "https://www.youtube.com/watch?v=KExEwose2cQ", "youtube": "KExEwose2cQ", "note": "", "minutes": 20},
+      {"id": "d12-m4", "source": "r", "title": "ITРазвитие. Урок №4.3. Работа с блоками", "url": "https://www.youtube.com/watch?v=m4PNtV3shMg", "youtube": "m4PNtV3shMg", "note": "", "minutes": 20}
+     ],
+     "practice": ["Создайте блоки: дверь 900 мм, окно 1200 мм, стул, стол 1200×800. Рисуйте их на слое 0.", "Вставьте 6 стульев вокруг стола с поворотом.", "Переопределите блок стула (BEDIT) и убедитесь, что изменились все вставки.", "Сохраните блок двери в отдельный файл (WBLOCK) и вставьте в новый чертёж."],
+     "questions": ["Почему геометрию блока рекомендуют рисовать на слое 0?", "Чем BLOCK отличается от WBLOCK?", "Как удалить из файла неиспользуемые блоки?"]},
+
+    {"n": 13, "week": 2, "tag": null, "title": "Атрибуты и динамические блоки (обзор)",
+     "goal": "Добавлять в блоки текстовые атрибуты и понять, как работают динамические блоки.",
+     "commands": ["ATTDEF", "EATTEDIT", "BATTMAN", "BEDIT: параметры и операции", "Видимость"],
+     "materials": [
+      {"id": "d13-m1", "source": "a", "title": "Dynamic blocks (уроки 1, 4, 7, 8)", "url": "https://www.autodesk.com/learn/ondemand/curated/dynamic-blocks", "note": "Understanding dynamic blocks, Create and test, Create and use attributes, Edit attributes", "minutes": 25},
+      {"id": "d13-m2", "source": "s", "title": "Статья SourceCAD: All about AutoCAD block attributes", "url": "https://sourcecad.com/all-about-autocad-block-attributes/", "note": "", "minutes": 15},
+      {"id": "d13-m3", "source": "s", "title": "Статья SourceCAD: AutoCAD dynamic blocks", "url": "https://sourcecad.com/blog/autocad-dynamic-blocks", "note": "", "minutes": 15},
+      {"id": "d13-m4", "source": "r", "title": "Алексей Меркулов. Плейлист «Уроки AutoCAD»: найдите уроки об атрибутах и динамических блоках", "url": "https://www.youtube.com/playlist?list=PLIV84uuUwBBDwLXOui4XYWwhe_47dc-Lg", "note": "Воспользуйтесь поиском по плейлисту", "minutes": 20}
+     ],
+     "practice": ["Создайте блок «Марка помещения» с атрибутами НОМЕР и НАЗВАНИЕ.", "Вставьте его 5 раз с разными значениями и измените одно значение двойным щелчком.", "Сделайте дверь динамической: параметр «Линейный» + операция «Растянуть» (ширина 700/800/900).", "Добавьте к двери параметр «Отражение»."],
+     "questions": ["Что хранит атрибут и чем он отличается от обычного текста?", "Как обновить все вставки после изменения атрибутов (BATTMAN)?", "Зачем нужны динамические блоки?"]},
+
+    {"n": 14, "week": 2, "tag": "test", "title": "Повторение недели: чертёж детали с оформлением",
+     "goal": "Оформить полноценный чертёж: слои, размеры, штриховка, текст, блоки.",
+     "commands": ["Все команды недель 1–2"],
+     "materials": [
+      {"id": "d14-m1", "source": "s", "title": "2D AutoCAD Practice drawing with annotations from scratch (целиком)", "url": "https://www.youtube.com/watch?v=-PngTk9Omso", "youtube": "-PngTk9Omso", "note": "", "minutes": 40},
+      {"id": "d14-m2", "source": "a", "title": "Справка AutoCAD: «Hitchhiker's Guide to AutoCAD», раздел Annotate", "url": "https://help.autodesk.com/view/ACD/2024/ENU/?guid=GUID-9399B4F7-F500-4FEF-9D2E-4C4E0E391656", "note": "Надписи и аннотации на чертеже. Переведите страницу браузером", "minutes": 10},
+      {"id": "d14-m3", "source": "r", "title": "Алексей Меркулов. Плейлист «Уроки AutoCAD» — 1–2 урока по слабым темам", "url": "https://www.youtube.com/playlist?list=PLIV84uuUwBBDwLXOui4XYWwhe_47dc-Lg", "note": "", "minutes": 20}
+     ],
+     "practice": ["Повторите чертёж из урока SourceCAD полностью: геометрия, размеры, надписи.", "Добавьте к детали дня 7 разрез со штриховкой и все размеры.", "Проверьте чертёж: всё на своих слоях, нет объектов на слое 0 (кроме геометрии блоков)."],
+     "questions": ["Сколько слоёв в вашем чертеже и зачем каждый?", "Какой размерный стиль вы использовали?", "Что бы вы вынесли в шаблон, чтобы не настраивать каждый раз?"]},
+
+    {"n": 15, "week": 3, "tag": null, "title": "Модель и лист: видовые экраны и масштаб",
+     "goal": "Понять пространство листа, создавать видовые экраны, задавать и блокировать масштаб.",
+     "commands": ["LAYOUT", "MVIEW", "MSPACE / PSPACE", "Масштаб ВЭ 1:1, 1:2, 1:50", "Блокировка ВЭ", "VPLAYER"],
+     "materials": [
+      {"id": "d15-m1", "source": "a", "title": "Back to Basics: Introduction to Layouts and Viewports (видео Autodesk)", "url": "https://www.autodesk.com/blogs/autocad/introduction-to-layouts-and-viewports-video-tutorial/", "note": "", "minutes": 15},
+      {"id": "d15-m2", "source": "a", "title": "Plotting your drawing (уроки 3–10: видовые экраны)", "url": "https://www.autodesk.com/learn/ondemand/curated/plotting-your-drawing", "note": "", "minutes": 20},
+      {"id": "d15-m3", "source": "s", "title": "Статья SourceCAD: Page setup in AutoCAD (разделы о видовых экранах)", "url": "https://sourcecad.com/blog/page-setup-in-autocad", "note": "", "minutes": 15},
+      {"id": "d15-m4", "source": "r", "title": "AutoCAD-Просто.ру. Листы в Автокад. Настройка и печать листа", "url": "https://www.youtube.com/watch?v=p2AyXDausQ8", "youtube": "p2AyXDausQ8", "note": "", "minutes": 20}
+     ],
+     "practice": ["Создайте лист А3 и разместите на нём два видовых экрана: общий вид 1:2 и выносной элемент 2:1.", "Заблокируйте масштаб обоих видовых экранов.", "Заморозьте слой «Оси» только в одном видовом экране (VPLAYER или «Заморозить в текущем ВЭ»).", "Скройте рамки видовых экранов, поместив их на непечатаемый слой."],
+     "questions": ["Почему чертим в модели в масштабе 1:1?", "Как задать масштаб видового экрана?", "Зачем блокировать видовой экран?"]},
+
+    {"n": 16, "week": 3, "tag": null, "title": "Аннотативность и рамка со штампом",
+     "goal": "Добиться одинакового размера текста и размеров в видовых экранах разного масштаба. Сделать рамку с основной надписью на атрибутах.",
+     "commands": ["Аннотативные стили", "CANNOSCALE", "ATTDEF", "FIELD", "Рамка А4/А3"],
+     "materials": [
+      {"id": "d16-m1", "source": "a", "title": "Understanding annotative text", "url": "https://www.autodesk.com/learn/ondemand/tutorial/understanding-annotative-text", "note": "", "minutes": 5},
+      {"id": "d16-m2", "source": "a", "title": "Create and use attributes", "url": "https://www.autodesk.com/learn/ondemand/tutorial/create-and-use-attributes", "note": "Рамка с атрибутами", "minutes": 6},
+      {"id": "d16-m3", "source": "s", "title": "Статья SourceCAD: Understanding annotative scale in AutoCAD", "url": "https://sourcecad.com/blog/annotation-scale-of-autocad", "note": "", "minutes": 15},
+      {"id": "d16-m4", "source": "s", "title": "Статья SourceCAD: How to make a title block in AutoCAD", "url": "https://sourcecad.com/title-block-autocad/", "note": "", "minutes": 15},
+      {"id": "d16-m5", "source": "r", "title": "Алексей Меркулов. Пошаговый план создания шаблона (части о листах и масштабах)", "url": "https://www.youtube.com/watch?v=4im3IxP6ZxY", "youtube": "4im3IxP6ZxY", "note": "", "minutes": 20}
+     ],
+     "practice": ["Сделайте текстовый и размерный стили аннотативными.", "Проставьте размеры на детали и проверьте, что в ВЭ 1:2 и 2:1 текст одной высоты.", "Нарисуйте рамку А3 (420×297, поле слева 20 мм, остальные 5 мм) и основную надпись 185×55.", "Превратите основную надпись в блок с атрибутами: наименование, масштаб, лист, разработал, дата."],
+     "questions": ["Что делает аннотативный объект?", "Как добавить объекту ещё один масштаб аннотаций?", "Почему штамп удобно делать блоком с атрибутами?"]},
+
+    {"n": 17, "week": 3, "tag": null, "title": "Печать и вывод в PDF",
+     "goal": "Настроить параметры листа, стили печати и вывести чертёж в PDF, в том числе несколько листов сразу.",
+     "commands": ["PAGESETUP", "PLOT (Ctrl+P)", "Стиль печати monochrome.ctb", "DWG To PDF.pc3", "PUBLISH", "EXPORTPDF"],
+     "materials": [
+      {"id": "d17-m1", "source": "a", "title": "AutoCAD LT Quick Start Guide: Printing drawings", "url": "https://www.autodesk.com/learn/ondemand/curated/autocad-lt-quick-start-guide/30PDCKRFbvRlTmOdRuhwSc", "note": "Подходит и для AutoCAD", "minutes": 6},
+      {"id": "d17-m2", "source": "a", "title": "Plotting your drawing (уроки 1–2, 11–17: параметры листа и стили печати)", "url": "https://www.autodesk.com/learn/ondemand/curated/plotting-your-drawing", "note": "", "minutes": 20},
+      {"id": "d17-m3", "source": "a", "title": "Как напечатать в PDF весь лист (статья поддержки Autodesk)", "url": "https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/How-to-print-pdf-in-full-layout-in-AutoCAD.html", "note": "", "minutes": 5},
+      {"id": "d17-m4", "source": "s", "title": "Статья SourceCAD: Page setup in AutoCAD (настройка и печать)", "url": "https://sourcecad.com/blog/page-setup-in-autocad", "note": "", "minutes": 15},
+      {"id": "d17-m5", "source": "r", "title": "AutoCAD-Просто.ру. Печать в Автокаде. Как печатать в AutoCAD правильно", "url": "https://www.youtube.com/watch?v=aJsLoqCJ_GI", "youtube": "aJsLoqCJ_GI", "note": "", "minutes": 20}
+     ],
+     "practice": ["Создайте именованный набор параметров листа «А3-PDF»: DWG To PDF.pc3, ISO A3, масштаб 1:1, monochrome.ctb.", "Выведите лист из дня 15 в PDF и проверьте толщины линий.", "Создайте второй лист и выведите оба одной командой PUBLISH в один PDF.", "Сравните печать из модели и с листа."],
+     "questions": ["Зачем нужен набор параметров листа?", "Что задаёт файл .ctb?", "Почему печатать с листа удобнее, чем из модели?"]},
+
+    {"n": 18, "week": 3, "tag": "proj", "title": "Проект «План квартиры», часть 1: стены и проёмы",
+     "goal": "Начать архитектурный план: шаблон, оси, наружные и внутренние стены.",
+     "commands": ["OFFSET", "TRIM", "MLINE (по желанию)", "Слои АР_Стены, АР_Оси"],
+     "materials": [
+      {"id": "d18-m1", "source": "s", "title": "Making a simple floor plan in AutoCAD — Part 1 of 3", "url": "https://www.youtube.com/watch?v=hO865EIE0p0", "youtube": "hO865EIE0p0", "note": "", "minutes": 35},
+      {"id": "d18-m2", "source": "a", "title": "Tutorial: Create a simple floor plan (Autodesk)", "url": "https://www.autodesk.com/learn/ondemand/module/create-a-simple-floor-plan/unit/6bp8Q749a3sfKqASwIcvY7", "note": "", "minutes": 15},
+      {"id": "d18-m3", "source": "s", "title": "Статья SourceCAD: Making a floor plan in AutoCAD from scratch", "url": "https://sourcecad.com/blog/making-a-floor-plan-in-autocad-from-scratch", "note": "", "minutes": 15},
+      {"id": "d18-m4", "source": "r", "title": "Алексей Меркулов. [AutoCAD для начинающих] Деталь ч.1: слои и подготовка", "url": "https://www.youtube.com/watch?v=dLW6VHRER2Y", "youtube": "dLW6VHRER2Y", "note": "Подготовка слоёв перед проектом", "minutes": 15}
+     ],
+     "practice": ["Создайте слои проекта: Оси, Стены_несущие, Перегородки, Проёмы, Мебель, Размеры, Текст, Штриховка.", "Начертите план однокомнатной квартиры примерно 6×9 м: наружные стены 380 мм, перегородки 120 мм.", "Прорежьте дверные (900) и оконные (1500) проёмы.", "Сохраните как project_plan.dwg."],
+     "questions": ["Почему стены удобно строить OFFSET от осей?", "Как быстро прорезать проём?", "Какие слои нужны для архитектурного плана?"]},
+
+    {"n": 19, "week": 3, "tag": "proj", "title": "Проект, часть 2: двери, окна, мебель",
+     "goal": "Наполнить план блоками: двери, окна, сантехника, мебель.",
+     "commands": ["INSERT", "DesignCenter (Ctrl+2)", "Динамические блоки", "MIRROR", "ROTATE"],
+     "materials": [
+      {"id": "d19-m1", "source": "s", "title": "Making a simple floor plan in AutoCAD — Part 2 of 3", "url": "https://www.youtube.com/watch?v=-iX-ZyvOiQA", "youtube": "-iX-ZyvOiQA", "note": "", "minutes": 35},
+      {"id": "d19-m2", "source": "a", "title": "Use palette tools (инструментальные палитры)", "url": "https://www.autodesk.com/learn/ondemand/tutorial/use-palette-tools", "note": "", "minutes": 3},
+      {"id": "d19-m3", "source": "r", "title": "ITРазвитие. Урок №4.3. Работа с блоками (повторение)", "url": "https://www.youtube.com/watch?v=m4PNtV3shMg", "youtube": "m4PNtV3shMg", "note": "Смотрите только если блоки ещё вызывают трудности", "minutes": 20}
+     ],
+     "practice": ["Вставьте двери и окна из своих блоков (день 12–13) или из DesignCenter.", "Расставьте мебель и сантехнику на слое «Мебель».", "Подпишите помещения блоком «Марка помещения» с атрибутами."],
+     "questions": ["Где в AutoCAD взять готовые блоки?", "Как развернуть дверь в другую сторону, не перерисовывая?", "Как посчитать количество вставленных дверей?"]},
+
+    {"n": 20, "week": 3, "tag": "proj", "title": "Проект, часть 3: размеры, штриховка, лист, PDF",
+     "goal": "Оформить план полностью и вывести на печать.",
+     "commands": ["DIMCONTINUE", "HATCH", "LAYOUT", "PLOT", "PUBLISH"],
+     "materials": [
+      {"id": "d20-m1", "source": "s", "title": "Making a simple floor plan in AutoCAD — Part 3 of 3", "url": "https://www.youtube.com/watch?v=2n5AIkPvIjA", "youtube": "2n5AIkPvIjA", "note": "", "minutes": 35},
+      {"id": "d20-m2", "source": "a", "title": "Plotting your drawing (повторение нужных уроков)", "url": "https://www.autodesk.com/learn/ondemand/curated/plotting-your-drawing", "note": "", "minutes": 10},
+      {"id": "d20-m3", "source": "r", "title": "AutoCAD-Просто.ру. Листы в Автокад. Настройка и печать листа (повторение)", "url": "https://www.youtube.com/watch?v=p2AyXDausQ8", "youtube": "p2AyXDausQ8", "note": "", "minutes": 20}
+     ],
+     "practice": ["Проставьте цепочки размеров по осям и габаритные размеры.", "Заштрихуйте стены.", "Разместите план на листе А3 в масштабе 1:50 с рамкой и штампом из дня 16.", "Выведите в PDF и проверьте: толщины, читаемость текста, масштаб."],
+     "questions": ["Какой масштаб выбран и почему он помещается на А3?", "Все ли размеры одинакового вида на листе?", "Что бы вы улучшили в проекте?"]},
+
+    {"n": 21, "week": 3, "tag": "test", "title": "Итог: шаблон, горячие клавиши, тест, знакомство с 3D",
+     "goal": "Собрать собственный шаблон, проверить знания и наметить дальнейшее обучение.",
+     "commands": ["SAVEAS → .dwt", "Горячие клавиши", "Знакомство с 3D: BOX, EXTRUDE"],
+     "materials": [
+      {"id": "d21-m1", "source": "a", "title": "AutoCAD keyboard shortcuts (официальная шпаргалка)", "url": "https://www.autodesk.com/shortcuts/autocad", "note": "", "minutes": 10},
+      {"id": "d21-m2", "source": "s", "title": "AutoCAD 3D beginner series — Part 1 of 3", "url": "https://www.youtube.com/watch?v=-rQvEPYbTkM", "youtube": "-rQvEPYbTkM", "note": "По желанию: взгляд на следующий шаг", "minutes": 30},
+      {"id": "d21-m3", "source": "a", "title": "Подготовка к сертификации AutoCAD Design & Drafting", "url": "https://www.autodesk.com/learn/ondemand/course/autocad-design-drafting-cert-prep", "note": "Обзор, что входит в экзамен", "minutes": 10},
+      {"id": "d21-m4", "source": "r", "title": "Profileschool. Autodesk AutoCAD: продвинутый уровень. Занятие №1 (Д. Щербаков)", "url": "https://www.youtube.com/watch?v=9K3dTK0G8yQ", "youtube": "9K3dTK0G8yQ", "note": "Чтобы понять, что изучать дальше", "minutes": 20}
+     ],
+     "practice": ["Сохраните собственный шаблон .dwt: единицы, слои, текстовые и размерные стили, лист А3 со штампом, набор параметров печати.", "Без подсказок начертите деталь из дня 7 и оформите её на листе за 40 минут.", "Составьте шпаргалку из 25 горячих клавиш и команд, которыми пользовались.", "Отметьте темы, где были трудности, их стоит повторить."],
+     "questions": ["Можете ли вы за час сделать чертёж детали с нуля до PDF?", "Какие 3 темы хотите углубить (3D, динамические блоки, внешние ссылки, листы)?", "Какая версия AutoCAD у вас и какие новые возможности стоит посмотреть?"]}
+  ]
+}

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru" data-root="./">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AutoCAD за 21 день — бесплатный курс 2D-черчения с нуля</title>
+<meta name="description" content="Бесплатный курс AutoCAD для начинающих: 21 день по 1,5–2 часа, уроки Autodesk, видео с русским переводом, практика с реальными размерами. Без регистрации, прогресс хранится в браузере.">
+<meta name="theme-color" content="#f7f8f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151a1f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1.5' y='1.5' width='29' height='29' fill='%23f7f8f6' stroke='%23182024' stroke-width='3'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='%23c42a3d'%3E21%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/arkush.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/app.js" defer></script>
+<script src="assets/js/home.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+
+<header class="site-bar">
+  <div class="wrap site-bar-in">
+    <a class="brand" href="./" aria-current="page">AutoCAD за&nbsp;<span>21</span>&nbsp;день</a>
+    <nav class="site-nav" aria-label="Разделы сайта">
+      <a href="program/">Программа</a>
+      <a href="reference/">Справочники</a>
+      <a href="progress/">Мой прогресс</a>
+    </nav>
+    <a class="site-progress" href="progress/" aria-label="Мой прогресс">
+      <small>Пройдено</small><b data-days-done>0 / 21</b>
+      <span class="ak-meter" data-days-meter role="progressbar" aria-label="Пройдено дней" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i style="width:0"></i></span>
+    </a>
+  </div>
+</header>
+
+<main id="content">
+  <div class="wrap page">
+
+    <!-- Штамп (TitleBlock) -->
+    <section class="ak-stamp" aria-labelledby="title">
+      <div class="ak-stamp-main">
+        <div class="ak-eyebrow">Бесплатный курс · 2D-черчение с нуля</div>
+        <h1 class="ak-stamp-title" id="title">AutoCAD за <span>21</span> день</h1>
+        <p class="ak-stamp-lead">Каждый день 1,5–2 часа: урок Autodesk, видео SourceCAD с русским переводом, урок на русском, практика и вопросы для самопроверки. Без регистрации и оплаты.</p>
+        <div class="stamp-actions">
+          <a class="ak-btn ak-btn-primary" id="ctaMain" href="day/1/">Начать с дня 1</a>
+          <a class="ak-btn" id="ctaToday" href="day/1/" hidden>К сегодняшнему дню</a>
+        </div>
+        <div class="ak-cmd">Команда: <b id="cmdline">_START  День 1</b><span class="ak-cursor" aria-hidden="true"></span></div>
+      </div>
+      <div class="ak-stamp-cells">
+        <div class="ak-cell"><small>Начало</small><strong id="cellStart">—</strong></div>
+        <div class="ak-cell"><small>Окончание</small><strong id="cellEnd">—</strong></div>
+        <div class="ak-cell"><small>Сегодня</small><strong id="cellToday">—</strong></div>
+        <div class="ak-cell"><small>Нагрузка</small><strong>1,5–2 ч/день</strong></div>
+        <div class="ak-cell"><small>Пройдено дней</small><strong id="cellDays">0 / 21</strong>
+          <div class="ak-meter" id="meterDays" role="progressbar" aria-label="Пройдено дней" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i style="width:0"></i></div></div>
+        <div class="ak-cell"><small>Материалы</small><strong id="cellRes">0 / 0</strong>
+          <div class="ak-meter" id="meterRes" role="progressbar" aria-label="Просмотрено материалов" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i style="width:0"></i></div></div>
+      </div>
+    </section>
+
+    <!-- Первый визит: выбор даты старта -->
+    <section class="ak-panel start-setup" id="startSetup" aria-labelledby="setupTitle">
+      <h2 id="setupTitle">Когда вы начинаете?</h2>
+      <p>Выберите дату старта. От неё считаются даты всех 21 дня и отметка «сегодня». Дату можно изменить позже, отметки при этом сохранятся.</p>
+      <form class="date-form">
+        <label><span>Дата старта</span><input class="date-input" type="date" name="start" required></label>
+        <button class="ak-btn" type="submit">Сохранить дату</button>
+      </form>
+      <p class="form-msg" aria-live="polite"></p>
+    </section>
+
+    <div class="layout">
+      <div class="col">
+
+        <section class="section" aria-labelledby="forWhom">
+          <div class="section-head">
+            <div class="ak-eyebrow">Для кого</div>
+            <h2 id="forWhom">Курс для тех, кто открывает AutoCAD впервые</h2>
+          </div>
+          <div class="cards">
+            <div class="ak-panel">
+              <h3>Начинающие</h3>
+              <p>Опыта в AutoCAD нет. Курс начинается с установки и интерфейса, каждое задание — с точными размерами и шагами.</p>
+            </div>
+            <div class="ak-panel">
+              <h3>Специалисты</h3>
+              <p>Инженеры, дизайнеры и чертёжники, которые переходят на AutoCAD. За три недели — от первых линий до листа в PDF.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="skills">
+          <div class="section-head">
+            <div class="ak-eyebrow">Что вы освоите</div>
+            <h2 id="skills">Шесть навыков 2D-черчения</h2>
+          </div>
+          <ul class="skills">
+            <li><span>Строить точно по координатам и привязкам</span><span class="chips"><code class="ak-code">@200,0</code><code class="ak-code">OSNAP (F3)</code></span></li>
+            <li><span>Редактировать, копировать и размножать объекты</span><span class="chips"><code class="ak-code">TRIM</code><code class="ak-code">OFFSET</code><code class="ak-code">ARRAY</code></span></li>
+            <li><span>Организовывать чертёж по слоям, типам и весам линий</span><span class="chips"><code class="ak-code">LAYER</code><code class="ak-code">LTSCALE</code></span></li>
+            <li><span>Подписывать чертёж, ставить размеры и штриховку</span><span class="chips"><code class="ak-code">MTEXT</code><code class="ak-code">DIMLINEAR</code><code class="ak-code">HATCH</code></span></li>
+            <li><span>Создавать блоки с атрибутами</span><span class="chips"><code class="ak-code">BLOCK</code><code class="ak-code">ATTDEF</code></span></li>
+            <li><span>Оформлять лист со штампом и печатать в PDF</span><span class="chips"><code class="ak-code">LAYOUT</code><code class="ak-code">PLOT</code></span></li>
+          </ul>
+          <p class="result"><b>Итог курса:</b> план квартиры на листе А3 в масштабе 1:50, выведенный в PDF, и собственный шаблон <code class="ak-code">.dwt</code>.</p>
+        </section>
+
+        <section class="section" aria-labelledby="planTitle">
+          <div class="section-head">
+            <div class="ak-eyebrow">План</div>
+            <h2 id="planTitle">21 день, три недели</h2>
+            <p>Все дни открыты сразу. Даты считаются от вашей даты старта, отметки сохраняются в этом браузере.</p>
+          </div>
+          <div class="plan" id="plan" aria-live="polite"></div>
+          <div class="plan-foot">
+            <a class="ak-btn" href="program/">Вся программа курса →</a>
+          </div>
+        </section>
+
+      </div>
+
+      <aside class="aside" aria-label="Справка">
+        <section class="ak-panel" id="startPanel" hidden>
+          <h3>Дата старта</h3>
+          <p class="start-value" id="startValue">—</p>
+          <form class="date-form">
+            <label><span>Изменить дату</span><input class="date-input" type="date" name="start" required></label>
+            <button class="ak-btn" type="submit">Сохранить</button>
+          </form>
+          <p class="form-msg" aria-live="polite"></p>
+        </section>
+
+        <section class="ak-panel">
+          <h3>Распорядок дня</h3>
+          <ul>
+            <li><b>20–30 мин</b> урок Autodesk: теория и термины</li>
+            <li><b>30–40 мин</b> SourceCAD: повторяйте за автором</li>
+            <li><b>~20 мин</b> урок на русском, закрепление</li>
+            <li><b>30–40 мин</b> практика по заданию дня</li>
+            <li><b>~5 мин</b> вопросы для самопроверки</li>
+          </ul>
+        </section>
+
+        <section class="ak-panel">
+          <h3>Источники материалов</h3>
+          <ul class="legend-list">
+            <li><span class="ak-src">Autodesk</span><span>Официальные уроки и справка, на английском</span></li>
+            <li><span class="ak-src">SourceCAD</span><span>Видео на английском с русским переводом</span></li>
+            <li><span class="ak-src">RU</span><span>Уроки на русском языке</span></li>
+          </ul>
+        </section>
+
+        <section class="ak-panel">
+          <h3>Без регистрации</h3>
+          <p>Прогресс хранится только в этом браузере. Чтобы продолжить на другом устройстве, скопируйте код прогресса.</p>
+          <a class="ak-btn-link ak-btn" href="progress/">Мой прогресс</a>
+        </section>
+      </aside>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Материалы: Autodesk, SourceCAD и авторы уроков на русском</span>
+    <a href="reference/#updates">Журнал обновлений</a>
+  </div>
+</footer>
+</body>
+</html>

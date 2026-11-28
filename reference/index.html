@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="ru" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Справочники — AutoCAD за 21 день</title>
+<meta name="description" content="Шпаргалка команд AutoCAD с сокращениями, горячие клавиши, как включить русский перевод видео, ответы на частые вопросы, полезные ссылки и журнал обновлений курса.">
+<meta name="theme-color" content="#f7f8f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151a1f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1.5' y='1.5' width='29' height='29' fill='%23f7f8f6' stroke='%23182024' stroke-width='3'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='%23c42a3d'%3E21%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/arkush.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/app.js" defer></script>
+<script src="../assets/js/reference.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+
+<header class="site-bar">
+  <div class="wrap site-bar-in">
+    <a class="brand" href="../">AutoCAD за&nbsp;<span>21</span>&nbsp;день</a>
+    <nav class="site-nav" aria-label="Разделы сайта">
+      <a href="../program/">Программа</a>
+      <a href="../reference/" aria-current="page">Справочники</a>
+      <a href="../progress/">Мой прогресс</a>
+    </nav>
+    <a class="site-progress" href="../progress/" aria-label="Мой прогресс">
+      <small>Пройдено</small><b data-days-done>0 / 21</b>
+      <span class="ak-meter" data-days-meter role="progressbar" aria-label="Пройдено дней" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i style="width:0"></i></span>
+    </a>
+  </div>
+</header>
+
+<main id="content">
+  <div class="wrap page">
+
+    <section class="ak-stamp" aria-labelledby="title">
+      <div class="ak-stamp-main">
+        <div class="ak-eyebrow">Под рукой во время занятий</div>
+        <h1 class="ak-stamp-title" id="title">Справочники</h1>
+        <p class="ak-stamp-lead">Команды курса с сокращениями, горячие клавиши, русский перевод видео, ответы на частые вопросы и журнал обновлений.</p>
+        <div class="ak-cmd">Команда: <b>_HELP  F1</b><span class="ak-cursor" aria-hidden="true"></span></div>
+      </div>
+      <div class="ak-stamp-cells">
+        <div class="ak-cell"><small>Версия курса</small><strong id="cellVersion">—</strong></div>
+        <div class="ak-cell"><small>Обновлено</small><strong id="cellUpdated">—</strong></div>
+        <div class="ak-cell"><small>Команд</small><strong id="cellCmds">—</strong></div>
+        <div class="ak-cell"><small>Проверка ссылок</small><strong>раз в 3 дня</strong></div>
+      </div>
+    </section>
+
+    <div class="layout">
+      <div class="col">
+
+        <!-- Шпаргалка команд -->
+        <section class="section" aria-labelledby="commands" id="cmds">
+          <div class="section-head">
+            <div class="ak-eyebrow">Шпаргалка</div>
+            <h2 id="commands">Команды курса</h2>
+            <p>Введите команду или её сокращение в командной строке и нажмите Enter. В русской версии AutoCAD ставьте перед английским названием подчёркивание: <span class="ak-kbd">_LINE</span>.</p>
+          </div>
+          <div class="cmd-search">
+            <label for="cmdFilter">Найти команду</label>
+            <input class="code-field cmd-input" id="cmdFilter" type="search" spellcheck="false" autocomplete="off" placeholder="TRIM, размер, слой…">
+          </div>
+          <p class="form-msg" id="cmdMsg" aria-live="polite"></p>
+
+          <div class="cmd-groups" id="cmdGroups">
+            <section class="cmd-group" aria-labelledby="g1">
+              <h3 id="g1">Файл и навигация</h3>
+              <ul class="cmd-list">
+                <li><code class="ak-code">ZOOM</code><span class="cmd-alias">Z</span><span>Приблизить или отдалить вид; <b>E</b> — показать всё</span><a href="../day/1/">день 1</a></li>
+                <li><code class="ak-code">PAN</code><span class="cmd-alias">P</span><span>Сдвинуть вид (удобнее зажатым колесом мыши)</span><a href="../day/1/">день 1</a></li>
+                <li><code class="ak-code">OPTIONS</code><span class="cmd-alias">OP</span><span>Настройки программы: цвета, сохранение, выбор</span><a href="../day/1/">день 1</a></li>
+                <li><code class="ak-code">NEW</code><span class="cmd-alias">Ctrl+N</span><span>Новый чертёж по шаблону (для миллиметров — acadiso.dwt)</span><a href="../day/2/">день 2</a></li>
+                <li><code class="ak-code">UNITS</code><span class="cmd-alias">UN</span><span>Единицы чертежа и точность</span><a href="../day/2/">день 2</a></li>
+                <li><code class="ak-code">SAVEAS</code><span class="cmd-alias">Ctrl+Shift+S</span><span>Сохранить как, в том числе шаблон .dwt</span><a href="../day/21/">день 21</a></li>
+              </ul>
+            </section>
+
+            <section class="cmd-group" aria-labelledby="g2">
+              <h3 id="g2">Рисование</h3>
+              <ul class="cmd-list">
+                <li><code class="ak-code">LINE</code><span class="cmd-alias">L</span><span>Отрезок</span><a href="../day/3/">день 3</a></li>
+                <li><code class="ak-code">RECTANG</code><span class="cmd-alias">REC</span><span>Прямоугольник, в том числе со скруглёнными углами</span><a href="../day/3/">день 3</a></li>
+                <li><code class="ak-code">CIRCLE</code><span class="cmd-alias">C</span><span>Круг: по центру и радиусу, по 3 точкам, касательный (TTR)</span><a href="../day/3/">день 3</a></li>
+                <li><code class="ak-code">ARC</code><span class="cmd-alias">A</span><span>Дуга</span><a href="../day/3/">день 3</a></li>
+                <li><code class="ak-code">PLINE</code><span class="cmd-alias">PL</span><span>Полилиния — один объект из отрезков и дуг</span><a href="../day/3/">день 3</a></li>
+                <li><code class="ak-code">POLYGON</code><span class="cmd-alias">POL</span><span>Правильный многоугольник</span><a href="../day/3/">день 3</a></li>
+                <li><code class="ak-code">ELLIPSE</code><span class="cmd-alias">EL</span><span>Эллипс</span><a href="../day/3/">день 3</a></li>
+                <li><code class="ak-code">MLINE</code><span class="cmd-alias">ML</span><span>Мультилиния, например стена из двух линий</span><a href="../day/18/">день 18</a></li>
+              </ul>
+            </section>
+
+            <section class="cmd-group" aria-labelledby="g3">
+              <h3 id="g3">Точность</h3>
+              <ul class="cmd-list">
+                <li><code class="ak-code">@x,y</code><span class="cmd-alias">—</span><span>Относительные координаты от предыдущей точки</span><a href="../day/2/">день 2</a></li>
+                <li><code class="ak-code">@длина&lt;угол</code><span class="cmd-alias">—</span><span>Полярный ввод: длина и угол от предыдущей точки</span><a href="../day/2/">день 2</a></li>
+                <li><code class="ak-code">OSNAP</code><span class="cmd-alias">OS</span><span>Настройка объектных привязок</span><a href="../day/4/">день 4</a></li>
+                <li><code class="ak-code">FROM</code><span class="cmd-alias">FRO</span><span>Точка со смещением от базовой</span><a href="../day/4/">день 4</a></li>
+              </ul>
+            </section>
+
+            <section class="cmd-group" aria-labelledby="g4">
+              <h3 id="g4">Редактирование</h3>
+              <ul class="cmd-list">
+                <li><code class="ak-code">MOVE</code><span class="cmd-alias">M</span><span>Переместить</span><a href="../day/5/">день 5</a></li>
+                <li><code class="ak-code">COPY</code><span class="cmd-alias">CO</span><span>Копировать</span><a href="../day/5/">день 5</a></li>
+                <li><code class="ak-code">ROTATE</code><span class="cmd-alias">RO</span><span>Повернуть</span><a href="../day/5/">день 5</a></li>
+                <li><code class="ak-code">SCALE</code><span class="cmd-alias">SC</span><span>Масштабировать</span><a href="../day/5/">день 5</a></li>
+                <li><code class="ak-code">MIRROR</code><span class="cmd-alias">MI</span><span>Зеркально отразить</span><a href="../day/5/">день 5</a></li>
+                <li><code class="ak-code">OFFSET</code><span class="cmd-alias">O</span><span>Подобие: параллельная копия на расстоянии</span><a href="../day/5/">день 5</a></li>
+                <li><code class="ak-code">TRIM</code><span class="cmd-alias">TR</span><span>Обрезать по границам</span><a href="../day/5/">день 5</a></li>
+                <li><code class="ak-code">EXTEND</code><span class="cmd-alias">EX</span><span>Удлинить до границы</span><a href="../day/5/">день 5</a></li>
+                <li><code class="ak-code">FILLET</code><span class="cmd-alias">F</span><span>Сопряжение (скругление); с радиусом 0 — угол</span><a href="../day/5/">день 5</a></li>
+                <li><code class="ak-code">CHAMFER</code><span class="cmd-alias">CHA</span><span>Фаска</span><a href="../day/5/">день 5</a></li>
+                <li><code class="ak-code">ERASE</code><span class="cmd-alias">E</span><span>Стереть (или клавиша Delete)</span><a href="../day/5/">день 5</a></li>
+                <li><code class="ak-code">ARRAY</code><span class="cmd-alias">AR</span><span>Массив: прямоугольный (ARRAYRECT) или круговой (ARRAYPOLAR)</span><a href="../day/6/">день 6</a></li>
+                <li><code class="ak-code">STRETCH</code><span class="cmd-alias">S</span><span>Растянуть часть объекта, выбранную рамкой справа налево</span><a href="../day/6/">день 6</a></li>
+                <li><code class="ak-code">JOIN</code><span class="cmd-alias">J</span><span>Соединить объекты в один</span><a href="../day/6/">день 6</a></li>
+                <li><code class="ak-code">PEDIT</code><span class="cmd-alias">PE</span><span>Редактировать полилинию: ширина, замыкание</span><a href="../day/6/">день 6</a></li>
+                <li><code class="ak-code">EXPLODE</code><span class="cmd-alias">X</span><span>Расчленить на простые объекты</span><a href="../day/6/">день 6</a></li>
+                <li><code class="ak-code">PROPERTIES</code><span class="cmd-alias">PR · Ctrl+1</span><span>Палитра свойств</span><a href="../day/6/">день 6</a></li>
+                <li><code class="ak-code">MATCHPROP</code><span class="cmd-alias">MA</span><span>Копировать свойства с одного объекта на другие</span><a href="../day/6/">день 6</a></li>
+              </ul>
+            </section>
+
+            <section class="cmd-group" aria-labelledby="g5">
+              <h3 id="g5">Слои, текст, размеры, штриховка</h3>
+              <ul class="cmd-list">
+                <li><code class="ak-code">LAYER</code><span class="cmd-alias">LA</span><span>Диспетчер слоёв</span><a href="../day/8/">день 8</a></li>
+                <li><code class="ak-code">LINETYPE</code><span class="cmd-alias">LT</span><span>Загрузить тип линии (например, CENTER)</span><a href="../day/8/">день 8</a></li>
+                <li><code class="ak-code">LTSCALE</code><span class="cmd-alias">LTS</span><span>Масштаб штрихов у всех типов линий</span><a href="../day/8/">день 8</a></li>
+                <li><code class="ak-code">LWEIGHT</code><span class="cmd-alias">LW</span><span>Вес (толщина) линий и его отображение</span><a href="../day/8/">день 8</a></li>
+                <li><code class="ak-code">LAYISO</code><span class="cmd-alias">—</span><span>Оставить видимым только слой выбранного объекта; LAYUNISO — вернуть</span><a href="../day/8/">день 8</a></li>
+                <li><code class="ak-code">TEXT</code><span class="cmd-alias">DT</span><span>Однострочный текст</span><a href="../day/9/">день 9</a></li>
+                <li><code class="ak-code">MTEXT</code><span class="cmd-alias">T · MT</span><span>Многострочный текст</span><a href="../day/9/">день 9</a></li>
+                <li><code class="ak-code">STYLE</code><span class="cmd-alias">ST</span><span>Текстовые стили: шрифт и высота</span><a href="../day/9/">день 9</a></li>
+                <li><code class="ak-code">FIND</code><span class="cmd-alias">—</span><span>Найти и заменить текст</span><a href="../day/9/">день 9</a></li>
+                <li><code class="ak-code">DIM</code><span class="cmd-alias">—</span><span>Универсальная команда размеров</span><a href="../day/10/">день 10</a></li>
+                <li><code class="ak-code">DIMLINEAR</code><span class="cmd-alias">DLI</span><span>Линейный размер</span><a href="../day/10/">день 10</a></li>
+                <li><code class="ak-code">DIMALIGNED</code><span class="cmd-alias">DAL</span><span>Параллельный размер</span><a href="../day/10/">день 10</a></li>
+                <li><code class="ak-code">DIMRADIUS</code><span class="cmd-alias">DRA</span><span>Радиус</span><a href="../day/10/">день 10</a></li>
+                <li><code class="ak-code">DIMDIAMETER</code><span class="cmd-alias">DDI</span><span>Диаметр</span><a href="../day/10/">день 10</a></li>
+                <li><code class="ak-code">DIMANGULAR</code><span class="cmd-alias">DAN</span><span>Угловой размер</span><a href="../day/10/">день 10</a></li>
+                <li><code class="ak-code">DIMCONTINUE</code><span class="cmd-alias">DCO</span><span>Размерная цепь от предыдущего размера</span><a href="../day/10/">день 10</a></li>
+                <li><code class="ak-code">DIMBASELINE</code><span class="cmd-alias">DBA</span><span>Размеры от общей базы</span><a href="../day/10/">день 10</a></li>
+                <li><code class="ak-code">DIMSTYLE</code><span class="cmd-alias">D</span><span>Размерные стили</span><a href="../day/10/">день 10</a></li>
+                <li><code class="ak-code">HATCH</code><span class="cmd-alias">H</span><span>Штриховка замкнутого контура</span><a href="../day/11/">день 11</a></li>
+                <li><code class="ak-code">HATCHEDIT</code><span class="cmd-alias">HE</span><span>Изменить штриховку: образец, масштаб, угол</span><a href="../day/11/">день 11</a></li>
+                <li><code class="ak-code">GRADIENT</code><span class="cmd-alias">GD</span><span>Градиентная заливка</span><a href="../day/11/">день 11</a></li>
+              </ul>
+            </section>
+
+            <section class="cmd-group" aria-labelledby="g6">
+              <h3 id="g6">Блоки и атрибуты</h3>
+              <ul class="cmd-list">
+                <li><code class="ak-code">BLOCK</code><span class="cmd-alias">B</span><span>Создать блок из объектов</span><a href="../day/12/">день 12</a></li>
+                <li><code class="ak-code">INSERT</code><span class="cmd-alias">I</span><span>Вставить блок</span><a href="../day/12/">день 12</a></li>
+                <li><code class="ak-code">WBLOCK</code><span class="cmd-alias">W</span><span>Сохранить блок в отдельный файл</span><a href="../day/12/">день 12</a></li>
+                <li><code class="ak-code">BEDIT</code><span class="cmd-alias">BE</span><span>Редактор блоков, в том числе динамических</span><a href="../day/12/">день 12</a></li>
+                <li><code class="ak-code">REFEDIT</code><span class="cmd-alias">—</span><span>Редактировать блок прямо на чертеже</span><a href="../day/12/">день 12</a></li>
+                <li><code class="ak-code">PURGE</code><span class="cmd-alias">PU</span><span>Удалить неиспользуемые блоки, слои и стили</span><a href="../day/12/">день 12</a></li>
+                <li><code class="ak-code">ADCENTER</code><span class="cmd-alias">ADC · Ctrl+2</span><span>DesignCenter: блоки и стили из других файлов</span><a href="../day/12/">день 12</a></li>
+                <li><code class="ak-code">ATTDEF</code><span class="cmd-alias">ATT</span><span>Определить атрибут блока</span><a href="../day/13/">день 13</a></li>
+                <li><code class="ak-code">EATTEDIT</code><span class="cmd-alias">—</span><span>Изменить значения атрибутов вставки</span><a href="../day/13/">день 13</a></li>
+                <li><code class="ak-code">BATTMAN</code><span class="cmd-alias">—</span><span>Диспетчер атрибутов блока, синхронизация вставок</span><a href="../day/13/">день 13</a></li>
+              </ul>
+            </section>
+
+            <section class="cmd-group" aria-labelledby="g7">
+              <h3 id="g7">Листы и печать</h3>
+              <ul class="cmd-list">
+                <li><code class="ak-code">LAYOUT</code><span class="cmd-alias">LO</span><span>Создать или переименовать лист</span><a href="../day/15/">день 15</a></li>
+                <li><code class="ak-code">MVIEW</code><span class="cmd-alias">MV</span><span>Видовой экран на листе</span><a href="../day/15/">день 15</a></li>
+                <li><code class="ak-code">MSPACE</code><span class="cmd-alias">MS</span><span>Войти в видовой экран (PSPACE, PS — выйти на лист)</span><a href="../day/15/">день 15</a></li>
+                <li><code class="ak-code">VPLAYER</code><span class="cmd-alias">—</span><span>Видимость слоёв в отдельном видовом экране</span><a href="../day/15/">день 15</a></li>
+                <li><code class="ak-code">CANNOSCALE</code><span class="cmd-alias">—</span><span>Текущий масштаб аннотаций</span><a href="../day/16/">день 16</a></li>
+                <li><code class="ak-code">FIELD</code><span class="cmd-alias">—</span><span>Поле: дата, имя файла, масштаб в тексте</span><a href="../day/16/">день 16</a></li>
+                <li><code class="ak-code">PAGESETUP</code><span class="cmd-alias">—</span><span>Наборы параметров листа</span><a href="../day/17/">день 17</a></li>
+                <li><code class="ak-code">PLOT</code><span class="cmd-alias">Ctrl+P</span><span>Печать и вывод в PDF</span><a href="../day/17/">день 17</a></li>
+                <li><code class="ak-code">PUBLISH</code><span class="cmd-alias">—</span><span>Пакетная печать нескольких листов в один PDF</span><a href="../day/17/">день 17</a></li>
+                <li><code class="ak-code">EXPORTPDF</code><span class="cmd-alias">—</span><span>Экспорт в PDF без окна печати</span><a href="../day/17/">день 17</a></li>
+              </ul>
+            </section>
+
+            <section class="cmd-group" aria-labelledby="g8">
+              <h3 id="g8">Знакомство с 3D</h3>
+              <ul class="cmd-list">
+                <li><code class="ak-code">BOX</code><span class="cmd-alias">—</span><span>Твёрдотельный параллелепипед</span><a href="../day/21/">день 21</a></li>
+                <li><code class="ak-code">EXTRUDE</code><span class="cmd-alias">EXT</span><span>Выдавить замкнутый контур в 3D-тело</span><a href="../day/21/">день 21</a></li>
+              </ul>
+            </section>
+          </div>
+        </section>
+
+        <!-- Горячие клавиши -->
+        <section class="section" aria-labelledby="keys" id="hotkeys">
+          <div class="section-head">
+            <div class="ak-eyebrow">Клавиатура и мышь</div>
+            <h2 id="keys">Горячие клавиши</h2>
+            <p>Полный список — в <a href="https://www.autodesk.com/shortcuts/autocad" target="_blank" rel="noopener">официальной шпаргалке Autodesk</a>.</p>
+          </div>
+          <div class="key-cols">
+            <div>
+              <h3 class="ak-block-title">Режимы рисования</h3>
+              <dl class="key-list">
+                <div><dt><span class="ak-kbd">F2</span></dt><dd>История команд</dd></div>
+                <div><dt><span class="ak-kbd">F3</span></dt><dd>Объектные привязки вкл/выкл</dd></div>
+                <div><dt><span class="ak-kbd">F7</span></dt><dd>Сетка</dd></div>
+                <div><dt><span class="ak-kbd">F8</span></dt><dd>Орто: только горизонталь и вертикаль</dd></div>
+                <div><dt><span class="ak-kbd">F9</span></dt><dd>Шаговая привязка</dd></div>
+                <div><dt><span class="ak-kbd">F10</span></dt><dd>Полярное отслеживание</dd></div>
+                <div><dt><span class="ak-kbd">F11</span></dt><dd>Объектное отслеживание</dd></div>
+                <div><dt><span class="ak-kbd">F12</span></dt><dd>Динамический ввод</dd></div>
+              </dl>
+            </div>
+            <div>
+              <h3 class="ak-block-title">Команды и окна</h3>
+              <dl class="key-list">
+                <div><dt><span class="ak-kbd">Enter</span> <span class="ak-kbd">Пробел</span></dt><dd>Завершить команду или повторить последнюю</dd></div>
+                <div><dt><span class="ak-kbd">Esc</span></dt><dd>Отменить команду, снять выделение</dd></div>
+                <div><dt><span class="ak-kbd">Ctrl+Z</span> <span class="ak-kbd">Ctrl+Y</span></dt><dd>Отменить и вернуть действие</dd></div>
+                <div><dt><span class="ak-kbd">Ctrl+S</span></dt><dd>Сохранить</dd></div>
+                <div><dt><span class="ak-kbd">Ctrl+P</span></dt><dd>Печать</dd></div>
+                <div><dt><span class="ak-kbd">Ctrl+1</span></dt><dd>Палитра свойств</dd></div>
+                <div><dt><span class="ak-kbd">Ctrl+2</span></dt><dd>DesignCenter</dd></div>
+                <div><dt><span class="ak-kbd">Ctrl+9</span></dt><dd>Показать или скрыть командную строку</dd></div>
+                <div><dt><span class="ak-kbd">Ctrl+Tab</span></dt><dd>Следующий открытый чертёж</dd></div>
+              </dl>
+            </div>
+            <div>
+              <h3 class="ak-block-title">Мышь</h3>
+              <dl class="key-list">
+                <div><dt>Колесо</dt><dd>Приблизить или отдалить вид</dd></div>
+                <div><dt>Зажатое колесо</dt><dd>Панорамирование</dd></div>
+                <div><dt>Двойной щелчок колесом</dt><dd>Показать весь чертёж</dd></div>
+                <div><dt><span class="ak-kbd">Shift</span> + правая кнопка</dt><dd>Разовая объектная привязка</dd></div>
+                <div><dt>Рамка слева направо</dt><dd>Выбрать объекты, целиком попавшие в рамку</dd></div>
+                <div><dt>Рамка справа налево</dt><dd>Выбрать всё, что рамка пересекает</dd></div>
+              </dl>
+            </div>
+          </div>
+        </section>
+
+        <!-- Русский перевод -->
+        <section class="section" aria-labelledby="ru" id="translate">
+          <div class="section-head">
+            <div class="ak-eyebrow">Видео на английском</div>
+            <h2 id="ru">Как включить русский перевод</h2>
+          </div>
+          <div class="cards">
+            <div class="ak-panel">
+              <h3>Видео SourceCAD (YouTube)</h3>
+              <ol class="steps">
+                <li>Запустите видео и нажмите <span class="ak-kbd">⚙</span> «Настройки».</li>
+                <li>Если есть пункт «Аудиодорожка», выберите <b>Русский</b>. Это автодубляж YouTube, он есть не на всех роликах.</li>
+                <li>Если дорожки нет: «Субтитры» → «Английский (автоматически)» → «Перевести» → <b>Русский</b>.</li>
+              </ol>
+              <p class="note">Если во встроенном плеере нет русской дорожки, нажмите «Открыть на YouTube» под видео.</p>
+            </div>
+            <div class="ak-panel">
+              <h3>Autodesk и статьи</h3>
+              <ol class="steps">
+                <li>Откройте страницу в Chrome или Edge.</li>
+                <li>Щёлкните правой кнопкой по странице → «Перевести на русский».</li>
+                <li>У видео Autodesk включите субтитры (CC) — их тоже переведёт браузер.</li>
+              </ol>
+              <p class="note">Команды в курсе даны по-английски. С подчёркиванием (<span class="ak-kbd">_LINE</span>) они работают в любой языковой версии AutoCAD.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section" aria-labelledby="faqTitle" id="faq">
+          <div class="section-head">
+            <div class="ak-eyebrow">FAQ</div>
+            <h2 id="faqTitle">Частые вопросы</h2>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>Где взять AutoCAD и сколько он стоит?</summary>
+              <p>На сайте Autodesk есть бесплатная пробная версия. Студенты и преподаватели могут получить бесплатную учебную лицензию через программу Autodesk Education — условия смотрите на сайте Autodesk. Сам курс бесплатный.</p>
+            </details>
+            <details>
+              <summary>Подойдёт ли AutoCAD LT или другая версия?</summary>
+              <p>Да. Курс посвящён 2D-черчению, и всё, кроме знакомства с 3D в день 21, работает в AutoCAD LT. В более старых версиях часть кнопок выглядит иначе, но команды те же — вводите их в командной строке.</p>
+            </details>
+            <details>
+              <summary>У меня русская версия AutoCAD. Как вводить команды из курса?</summary>
+              <p>Ставьте перед английским названием подчёркивание: <span class="ak-kbd">_LINE</span>, <span class="ak-kbd">_TRIM</span>. Так команда сработает в любой языковой версии. Сокращения вроде <span class="ak-kbd">L</span> в русской версии могут не работать.</p>
+            </details>
+            <details>
+              <summary>Можно ли идти быстрее или пропустить день?</summary>
+              <p>Да. Все 21 день открыты сразу, даты — только ориентир от вашей даты старта. Дату можно изменить на странице <a href="../progress/">«Мой прогресс»</a>, отметки при этом сохранятся.</p>
+            </details>
+            <details>
+              <summary>Где хранятся мои отметки?</summary>
+              <p>Только в этом браузере, на сервер ничего не отправляется. Если очистить данные браузера, отметки пропадут. Чтобы перенести их на другое устройство или сохранить, скопируйте код на странице <a href="../progress/#transfer">«Мой прогресс»</a>.</p>
+            </details>
+            <details>
+              <summary>Видео не воспроизводится на сайте</summary>
+              <p>Некоторые авторы запрещают показывать свои видео на других сайтах. Нажмите «Открыть на YouTube» под видео — оно откроется в новой вкладке.</p>
+            </details>
+            <details>
+              <summary>Ссылка на материал не открывается</summary>
+              <p>Ссылки проверяются раз в 3 дня, нерабочие заменяются. Пока замены нет, используйте другие материалы этого дня — каждая тема разобрана в нескольких источниках.</p>
+            </details>
+            <details>
+              <summary>Можно ли учиться на Mac?</summary>
+              <p>Да, есть AutoCAD для Mac. Команды те же, но интерфейс отличается: вместо ленты — палитры и панель инструментов, поэтому вводите команды в командной строке.</p>
+            </details>
+          </div>
+        </section>
+
+        <!-- Ссылки -->
+        <section class="section" aria-labelledby="linksTitle" id="links">
+          <div class="section-head">
+            <div class="ak-eyebrow">Источники</div>
+            <h2 id="linksTitle">Полезные ссылки</h2>
+          </div>
+          <ul class="res-list">
+            <li class="ak-res ref-link"><span class="ak-src">Autodesk</span><span><a href="https://help.autodesk.com/view/ACD/2027/ENU/" target="_blank" rel="noopener">Справка AutoCAD 2027</a><span class="ak-res-note">Описание всех команд и настроек</span></span></li>
+            <li class="ak-res ref-link"><span class="ak-src">Autodesk</span><span><a href="https://help.autodesk.com/view/ACD/2025/ENU/?guid=ACD_FOUNDATIONS_STEP_BY_STEP_LANDING" target="_blank" rel="noopener">AutoCAD Foundations: пошаговое обучение</a><span class="ak-res-note">Основы по шагам, удобно для повторения</span></span></li>
+            <li class="ak-res ref-link"><span class="ak-src">Autodesk</span><span><a href="https://www.autodesk.com/shortcuts/autocad" target="_blank" rel="noopener">Горячие клавиши AutoCAD</a><span class="ak-res-note">Официальная шпаргалка, можно скачать PDF</span></span></li>
+            <li class="ak-res ref-link"><span class="ak-src">Autodesk</span><span><a href="https://www.autodesk.com/learn/catalog/autocad" target="_blank" rel="noopener">Каталог курсов Autodesk по AutoCAD</a><span class="ak-res-note">Что изучать после курса</span></span></li>
+            <li class="ak-res ref-link"><span class="ak-src">SourceCAD</span><span><a href="https://sourcecad.com/free-course" target="_blank" rel="noopener">SourceCAD: бесплатные курсы</a><span class="ak-res-note">На английском, переводите браузером</span></span></li>
+            <li class="ak-res ref-link"><span class="ak-src">RU</span><span><a href="https://www.youtube.com/playlist?list=PL7uuZE4P3l1uwnJ39c_81Z7FpY_T4yKxG" target="_blank" rel="noopener">ITРазвитие: «Видеоуроки AutoCAD для начинающих»</a><span class="ak-res-note">Плейлист из 23 уроков</span></span></li>
+            <li class="ak-res ref-link"><span class="ak-src">RU</span><span><a href="https://www.youtube.com/playlist?list=PLIV84uuUwBBDwLXOui4XYWwhe_47dc-Lg" target="_blank" rel="noopener">Алексей Меркулов: «Уроки AutoCAD»</a><span class="ak-res-note">Плейлист, ищите нужную тему по названию</span></span></li>
+          </ul>
+        </section>
+
+        <!-- Журнал обновлений -->
+        <section class="section" aria-labelledby="updTitle" id="updates">
+          <div class="section-head">
+            <div class="ak-eyebrow">Журнал</div>
+            <h2 id="updTitle">Журнал обновлений</h2>
+            <p>Раз в 3 дня ссылки курса проверяются: нерабочие заменяются, новые удачные уроки добавляются после согласования. Изменения записываются сюда.</p>
+          </div>
+          <ol class="upd-log" id="updLog"></ol>
+        </section>
+
+      </div>
+
+      <aside class="aside ref-aside" aria-label="На этой странице">
+        <nav class="ak-panel toc" aria-labelledby="tocTitle">
+          <h3 id="tocTitle">На этой странице</h3>
+          <ul>
+            <li><a href="#cmds">Команды курса</a></li>
+            <li><a href="#hotkeys">Горячие клавиши</a></li>
+            <li><a href="#translate">Русский перевод</a></li>
+            <li><a href="#faq">Частые вопросы</a></li>
+            <li><a href="#links">Полезные ссылки</a></li>
+            <li><a href="#updates">Журнал обновлений</a></li>
+          </ul>
+        </nav>
+        <section class="ak-panel">
+          <h3>Программа курса</h3>
+          <p>Цель, команды и материалы каждого из 21 дня.</p>
+          <a class="ak-btn-link ak-btn" href="../program/">Вся программа курса</a>
+        </section>
+      </aside>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Материалы: Autodesk, SourceCAD и авторы уроков на русском</span>
+    <a href="../reference/#updates">Журнал обновлений</a>
+  </div>
+</footer>
+</body>
+</html>

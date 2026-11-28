@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Программа курса — AutoCAD за 21 день</title>
+<meta name="description" content="Программа бесплатного курса «AutoCAD за 21 день»: три недели, цель и команды каждого дня — от интерфейса и координат до листа А3 в PDF и собственного шаблона.">
+<meta name="theme-color" content="#f7f8f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151a1f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1.5' y='1.5' width='29' height='29' fill='%23f7f8f6' stroke='%23182024' stroke-width='3'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='%23c42a3d'%3E21%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/arkush.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/app.js" defer></script>
+<script src="../assets/js/program.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+
+<header class="site-bar">
+  <div class="wrap site-bar-in">
+    <a class="brand" href="../">AutoCAD за&nbsp;<span>21</span>&nbsp;день</a>
+    <nav class="site-nav" aria-label="Разделы сайта">
+      <a href="../program/" aria-current="page">Программа</a>
+      <a href="../reference/">Справочники</a>
+      <a href="../progress/">Мой прогресс</a>
+    </nav>
+    <a class="site-progress" href="../progress/" aria-label="Мой прогресс">
+      <small>Пройдено</small><b data-days-done>0 / 21</b>
+      <span class="ak-meter" data-days-meter role="progressbar" aria-label="Пройдено дней" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i style="width:0"></i></span>
+    </a>
+  </div>
+</header>
+
+<main id="content">
+  <div class="wrap page">
+
+    <section class="ak-stamp" aria-labelledby="title">
+      <div class="ak-stamp-main">
+        <div class="ak-eyebrow">3 недели · 21 день · 1,5–2 часа в день</div>
+        <h1 class="ak-stamp-title" id="title">Программа курса</h1>
+        <p class="ak-stamp-lead">Цель, команды и материалы каждого дня. Неделя 1 — рисование и редактирование, неделя 2 — оформление чертежа, неделя 3 — листы, печать и итоговый проект.</p>
+        <div class="stamp-actions">
+          <a class="ak-btn ak-btn-primary" id="ctaMain" href="../day/1/">Начать с дня 1</a>
+        </div>
+        <div class="ak-cmd">Команда: <b id="cmdline">_LIST  21 день · 3 недели</b><span class="ak-cursor" aria-hidden="true"></span></div>
+      </div>
+      <div class="ak-stamp-cells">
+        <div class="ak-cell"><small>Начало</small><strong id="cellStart">—</strong></div>
+        <div class="ak-cell"><small>Окончание</small><strong id="cellEnd">—</strong></div>
+        <div class="ak-cell"><small>Сегодня</small><strong id="cellToday">—</strong></div>
+        <div class="ak-cell"><small>Пройдено дней</small><strong id="cellDays">0 / 21</strong>
+          <div class="ak-meter" id="meterDays" role="progressbar" aria-label="Пройдено дней" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i style="width:0"></i></div></div>
+      </div>
+    </section>
+
+    <div class="layout">
+      <div class="col">
+
+        <section class="section" aria-labelledby="planTitle">
+          <div class="section-head">
+            <div class="ak-eyebrow">План</div>
+            <h2 id="planTitle">21 день по неделям</h2>
+            <p>Все дни открыты сразу. Даты считаются от вашей даты старта — её можно изменить на странице «Мой прогресс».</p>
+          </div>
+          <div class="filter-bar">
+            <div class="filter-tabs" role="group" aria-label="Показать неделю">
+              <button class="ak-tab" type="button" data-filter="all" aria-pressed="true">Все дни</button>
+              <button class="ak-tab" type="button" data-filter="1" aria-pressed="false">Неделя 1</button>
+              <button class="ak-tab" type="button" data-filter="2" aria-pressed="false">Неделя 2</button>
+              <button class="ak-tab" type="button" data-filter="3" aria-pressed="false">Неделя 3</button>
+            </div>
+            <button class="ak-btn" type="button" id="toToday" hidden>К сегодняшнему дню</button>
+          </div>
+          <p class="visually-hidden" id="filterMsg" aria-live="polite"></p>
+          <div class="plan plan-full" id="plan"></div>
+        </section>
+
+      </div>
+
+      <aside class="aside" aria-label="Справка">
+        <section class="ak-panel">
+          <h3>Из чего состоит день</h3>
+          <ul>
+            <li><b>Цель</b> — что вы сможете в конце дня</li>
+            <li><b>Команды</b> — их стоит запомнить</li>
+            <li><b>Материалы</b> — урок Autodesk, видео SourceCAD, урок на русском</li>
+            <li><b>Практика</b> — задание с точными размерами</li>
+            <li><b>Самопроверка</b> — вопросы по теме дня</li>
+          </ul>
+        </section>
+
+        <section class="ak-panel">
+          <h3>Отметки дней</h3>
+          <ul class="legend-list">
+            <li><span class="ak-pill ak-pill-proj">проект</span><span>Работа над итоговым планом квартиры</span></li>
+            <li><span class="ak-pill ak-pill-test">контроль</span><span>Повторение и проверка пройденного</span></li>
+            <li><span class="ak-pill ak-pill-today">сегодня</span><span>День по вашему графику</span></li>
+          </ul>
+        </section>
+
+        <section class="ak-panel">
+          <h3>Итог курса</h3>
+          <p>План квартиры на листе А3 в масштабе 1:50, выведенный в PDF, и собственный шаблон <code class="ak-code">.dwt</code>.</p>
+        </section>
+
+        <section class="ak-panel">
+          <h3>Справочники</h3>
+          <p>Шпаргалка команд, горячие клавиши и ответы на частые вопросы.</p>
+          <a class="ak-btn-link ak-btn" href="../reference/">Открыть справочники</a>
+        </section>
+      </aside>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Материалы: Autodesk, SourceCAD и авторы уроков на русском</span>
+    <a href="../reference/#updates">Журнал обновлений</a>
+  </div>
+</footer>
+</body>
+</html>
